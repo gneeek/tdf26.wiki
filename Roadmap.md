@@ -2,9 +2,11 @@
 
 Last updated: v0.6.0 (2026-04-04)
 
-## Now
+## Now - v0.6.1
 
-Planning next release.
+**Goal: Further content enrichment** - Richer map data and better navigation.
+
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+content-enrichment%22+milestone%3Av0.6.1)
 
 ## Next
 
