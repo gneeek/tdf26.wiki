@@ -26,19 +26,18 @@ The following rules are stored in Claude's memory and applied across all convers
 5. Create a feature branch, implement, PR, review.
 
 ### Branch and PR workflow
-- Work in a `dev` branch and merge to `main` only after Justin approves.
-- Create a feature branch per issue (e.g., `feature/issue-7-split-gpx`).
-- Open a PR from the feature branch to `dev` for Justin's review.
-- Only merge to `dev` after Justin approves, then move to the next issue.
-- Merge `dev` to `main` as a separate approval step.
-- NEVER push directly to `main` after initial setup, even to resolve merge conflicts.
-- If a dev-to-main PR has conflicts, close the PR, resolve conflicts locally on a branch, and open a NEW PR for Justin to review.
-- When a PR is merged to `dev`, close the corresponding GitHub issue with a comment noting it's merged to dev. Don't wait for the main merge.
+- Feature branches merge directly to `main` via PR. There is no dev branch.
+- Create a feature branch per issue from main (e.g., `feature/issue-7-split-gpx`).
+- Open a PR to `main` for Justin's review.
+- NEVER push directly to `main` - always use PRs.
+- When a PR is merged, close the corresponding GitHub issue with a comment.
 - When pushing additional commits to a PR, always add a PR comment explaining what changed and why.
 - Prefix all GitHub PR/issue comments with `**[Claude]:**` so it's clear which comments are from Claude vs Justin.
 
 ### Release process
-- After completing a release merge to main, update the Roadmap wiki page.
+- To release: tag main, create GitHub release, deploy, update wiki.
+- No separate release branch or merge step needed.
+- Update the Roadmap wiki page after releasing.
 - Add a retrospective to the wiki Retrospectives page.
 - Review: did coverage go up or down this release?
 

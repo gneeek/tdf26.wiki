@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: v0.4.3 (2026-04-04)
+Last updated: v0.5.0 (2026-04-04)
 
 ## Now
 
@@ -20,6 +20,7 @@ Planning next release.
 
 ## Completed
 
+- **v0.5.0** - Reduce release friction - dropped dev branch ([milestone](https://github.com/gneeek/tdf26/milestone/18?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.5.0))
 - **v0.4.3** - Publishing polish ([milestone](https://github.com/gneeek/tdf26/milestone/17?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.3))
 - **v0.4.2** - CI safety net ([milestone](https://github.com/gneeek/tdf26/milestone/16?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.2))
 - **v0.4.1** - Mobile-ready ([milestone](https://github.com/gneeek/tdf26/milestone/15?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.1))
