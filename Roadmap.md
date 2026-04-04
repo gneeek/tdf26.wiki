@@ -2,9 +2,11 @@
 
 Last updated: v0.6.2 (2026-04-04)
 
-## Now
+## Now - v0.7.0
 
-Planning next release.
+**Goal: Improve publishing process** - Better tools for preparing and publishing entries.
+
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+publishing-process%22)
 
 ## Next
 
