@@ -1,12 +1,10 @@
 # Roadmap
 
-Last updated: v0.6.2 (2026-04-04)
+Last updated: v0.7.0 (2026-04-04)
 
-## Now - v0.7.0
+## Now
 
-**Goal: Improve publishing process** - Better tools for preparing and publishing entries.
-
-[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+publishing-process%22)
+Planning next release.
 
 ## Next
 
@@ -22,6 +20,7 @@ Last updated: v0.6.2 (2026-04-04)
 
 ## Completed
 
+- **v0.7.0** - Improve publishing process ([milestone](https://github.com/gneeek/tdf26/milestone/21?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.7.0))
 - **v0.6.1** - Further content enrichment ([milestone](https://github.com/gneeek/tdf26/milestone/20?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.6.2))
 - **v0.6.0** - Content enrichment ([milestone](https://github.com/gneeek/tdf26/milestone/19?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.6.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v050---v060---streamlined-workflow-and-content-enrichment))
 - **v0.5.0-v0.5.3** - Reduce release friction - dropped dev branch, test coverage ([milestone](https://github.com/gneeek/tdf26/milestone/18?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.5.0))
