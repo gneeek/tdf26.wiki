@@ -1,14 +1,8 @@
 # Roadmap
 
-Last updated: post v0.4.0 (2026-04-04)
+Last updated: v0.4.1 (2026-04-04)
 
-## Now - v0.4.1
-
-**Goal: Mobile-ready** - Make the site work well on mobile screens.
-
-[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+mobile-ready%22)
-
-## Next - v0.4.2
+## Now - v0.4.2
 
 **Goal: CI safety net** - Validate that CI catches regressions before opening development to contributors. Test the pipeline end-to-end with an intentional break.
 
@@ -24,6 +18,7 @@ Last updated: post v0.4.0 (2026-04-04)
 
 ## Completed
 
+- **v0.4.1** - Mobile-ready ([milestone](https://github.com/gneeek/tdf26/milestone/15?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.1))
 - **v0.4.0** - Theme, navigation, competition system, introduction content ([milestone](https://github.com/gneeek/tdf26/milestone/14?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v040---theme-navigation-competition-system))
 - **v0.3.0** - Testing and CI ([release](https://github.com/gneeek/tdf26/releases/tag/v0.3.0))
 - **v0.2.1** - Test frameworks, coverage badges
