@@ -2,13 +2,17 @@
 
 Last updated: v0.4.2 (2026-04-04)
 
-## Now
+## Now - v0.4.3
 
-Planning next release.
+**Goal: Publishing polish** - Fix rough edges that readers will hit as entries start publishing.
+
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+publishing-polish%22)
+
+## Next
+
+**Content enrichment** - Make entries richer as the route progresses through interesting terrain. Local attractions on maps, pro cycling race context.
 
 ## Later
-
-**Content enrichment** - Add local points of interest to maps, integrate pro cycling race data, and expand image sources beyond Wikimedia Commons.
 
 **Admin workflow** - Improve the admin interface with a POI editor, live entry preview, publish schedule editor, and site settings.
 
