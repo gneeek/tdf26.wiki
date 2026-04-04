@@ -1,37 +1,31 @@
 # Roadmap
 
-Last updated: v0.4.0 (2026-04-04)
+Last updated: post v0.4.0 (2026-04-04)
 
-## Now
+## Now - v0.4.1
 
-Planning next release. Topics to discuss before starting:
-- Release scoping - smaller focused releases
-- Red-green-refactor workflow and issue conventions
-- Test coverage strategy
+**Goal: Mobile-ready** - Make the site work well on mobile screens.
 
-## Next
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+mobile-ready%22)
 
-- CI validation exercise - verify CI catches regressions before opening to contributors
-- [#24](https://github.com/gneeek/tdf26/issues/24) Mobile-responsive refinements across all components
-- [#50](https://github.com/gneeek/tdf26/issues/50) Map layer with local attractions mentioned in articles
-- [#134](https://github.com/gneeek/tdf26/issues/134) Add build smoke test to CI to catch breaking dependency upgrades
+## Next - v0.4.2
+
+**Goal: CI safety net** - Validate that CI catches regressions before opening development to contributors. Test the pipeline end-to-end with an intentional break.
 
 ## Later
 
-- [#57](https://github.com/gneeek/tdf26/issues/57) Add current pro cycling races from ProCyclingStats
-- [#51](https://github.com/gneeek/tdf26/issues/51) Admin page - POI editor for custom map layers
-- [#71](https://github.com/gneeek/tdf26/issues/71) Admin page - site settings editor
-- [#72](https://github.com/gneeek/tdf26/issues/72) Admin page - entry live preview
-- [#73](https://github.com/gneeek/tdf26/issues/73) Admin page - publish schedule editor
-- [#103](https://github.com/gneeek/tdf26/issues/103) Add Flickr CC image search to admin image selector
-- [#104](https://github.com/gneeek/tdf26/issues/104) Add Wikipedia article images to admin image selector
+**Content enrichment** - Add local points of interest to maps, integrate pro cycling race data, and expand image sources beyond Wikimedia Commons.
+
+**Admin workflow** - Improve the admin interface with a POI editor, live entry preview, publish schedule editor, and site settings.
+
+**Test maturity** - Increase business logic test coverage to >80%, adopt red-green-refactor workflow for new features, and validate CI catches real regressions.
 
 ## Completed
 
-- **v0.4.0** - Theme, navigation, competition system, introduction content
-- **v0.3.0** - Testing and CI (Milestone 10)
+- **v0.4.0** - Theme, navigation, competition system, introduction content ([milestone](https://github.com/gneeek/tdf26/milestone/14?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v040---theme-navigation-competition-system))
+- **v0.3.0** - Testing and CI ([release](https://github.com/gneeek/tdf26/releases/tag/v0.3.0))
 - **v0.2.1** - Test frameworks, coverage badges
 - **v0.2.0** - Map markers, rider progress layer, elevation profile labels
-- Milestone 8: Production deployment (OVH VM, Caddy, SSL, CI/CD)
+- Milestone 8: Production deployment
 - Milestone 6: Admin interface
 - Milestones 2-5: Data pipeline, rider stats, publishing, UI enhancements
