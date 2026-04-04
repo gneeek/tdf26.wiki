@@ -1,12 +1,10 @@
 # Roadmap
 
-Last updated: v0.5.3 (2026-04-04)
+Last updated: v0.6.0 (2026-04-04)
 
-## Now - v0.6.0
+## Now
 
-**Goal: Content enrichment** - Make entries richer as the route progresses through interesting terrain.
-
-[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+content-enrichment%22)
+Planning next release.
 
 ## Next
 
@@ -22,7 +20,8 @@ Last updated: v0.5.3 (2026-04-04)
 
 ## Completed
 
-- **v0.5.0-v0.5.2** - Reduce release friction - dropped dev branch, test coverage (Python 85%, JS 26%) ([milestone](https://github.com/gneeek/tdf26/milestone/18?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.5.0)) ([milestone](https://github.com/gneeek/tdf26/milestone/18?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.5.0))
+- **v0.6.0** - Content enrichment ([milestone](https://github.com/gneeek/tdf26/milestone/19?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.6.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v050---v060---streamlined-workflow-and-content-enrichment))
+- **v0.5.0-v0.5.3** - Reduce release friction - dropped dev branch, test coverage ([milestone](https://github.com/gneeek/tdf26/milestone/18?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.5.0))
 - **v0.4.3** - Publishing polish ([milestone](https://github.com/gneeek/tdf26/milestone/17?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.3))
 - **v0.4.2** - CI safety net ([milestone](https://github.com/gneeek/tdf26/milestone/16?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.2))
 - **v0.4.1** - Mobile-ready ([milestone](https://github.com/gneeek/tdf26/milestone/15?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.1))
