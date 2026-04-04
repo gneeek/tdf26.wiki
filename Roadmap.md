@@ -1,14 +1,16 @@
 # Roadmap
 
-Last updated: v0.5.2 (2026-04-04)
+Last updated: v0.5.3 (2026-04-04)
 
-## Now
+## Now - v0.6.0
 
-Planning next release.
+**Goal: Content enrichment** - Make entries richer as the route progresses through interesting terrain.
+
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+content-enrichment%22)
 
 ## Next
 
-**Content enrichment** - Make entries richer as the route progresses through interesting terrain. Local attractions on maps, pro cycling race context.
+**Live race data** - Show current pro cycling race results during the publication window.
 
 ## Later
 
