@@ -1,24 +1,13 @@
 # Roadmap
 
-Last updated: post v0.3.0 (2026-04-04)
+Last updated: v0.4.0 (2026-04-04)
 
-## Now - v0.4.0
+## Now
 
-Colour theme, navigation, and the jersey competition system.
-
-- [x] [#152](https://github.com/gneeek/tdf26/issues/152) Add roadmap link to README
-- [x] [#153](https://github.com/gneeek/tdf26/issues/153) Review and update project README
-- [ ] [#55](https://github.com/gneeek/tdf26/issues/55) Select a colour theme for the site
-- [ ] [#133](https://github.com/gneeek/tdf26/issues/133) Add entries dropdown menu in header bar
-- [ ] [#156](https://github.com/gneeek/tdf26/issues/156) Define sprint and climbing point locations across segments
-- [ ] [#157](https://github.com/gneeek/tdf26/issues/157) Calculate rider points from daily logs and point locations
-- [ ] [#158](https://github.com/gneeek/tdf26/issues/158) Display jersey awards in rider dashboard
-- [ ] [#159](https://github.com/gneeek/tdf26/issues/159) Generate segment race narrative for publish pipeline
-- [ ] [#155](https://github.com/gneeek/tdf26/issues/155) Add competition rules section to the site
-- [ ] [#160](https://github.com/gneeek/tdf26/issues/160) Refine typography - font sizes, heading weight, letter spacing
-- [ ] [#161](https://github.com/gneeek/tdf26/issues/161) Include published introduction content in site
-
-Parent issue: [#65](https://github.com/gneeek/tdf26/issues/65) Track and display jersey awards in rider standings
+Planning next release. Topics to discuss before starting:
+- Release scoping - smaller focused releases
+- Red-green-refactor workflow and issue conventions
+- Test coverage strategy
 
 ## Next
 
@@ -39,6 +28,7 @@ Parent issue: [#65](https://github.com/gneeek/tdf26/issues/65) Track and display
 
 ## Completed
 
+- **v0.4.0** - Theme, navigation, competition system, introduction content
 - **v0.3.0** - Testing and CI (Milestone 10)
 - **v0.2.1** - Test frameworks, coverage badges
 - **v0.2.0** - Map markers, rider progress layer, elevation profile labels
