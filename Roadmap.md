@@ -1,10 +1,10 @@
 # Roadmap
 
-Last updated: v0.4.1 (2026-04-04)
+Last updated: v0.4.2 (2026-04-04)
 
-## Now - v0.4.2
+## Now
 
-**Goal: CI safety net** - Validate that CI catches regressions before opening development to contributors. Test the pipeline end-to-end with an intentional break.
+Planning next release.
 
 ## Later
 
@@ -12,12 +12,13 @@ Last updated: v0.4.1 (2026-04-04)
 
 **Admin workflow** - Improve the admin interface with a POI editor, live entry preview, publish schedule editor, and site settings.
 
-**Test maturity** - Increase business logic test coverage to >80%, adopt red-green-refactor workflow for new features, and validate CI catches real regressions.
+**Test maturity** - Increase business logic test coverage to >80%, adopt red-green-refactor workflow for new features.
 
 **Accessibility** - WCAG accessibility audit and remediation across all pages and components.
 
 ## Completed
 
+- **v0.4.2** - CI safety net ([milestone](https://github.com/gneeek/tdf26/milestone/16?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.2))
 - **v0.4.1** - Mobile-ready ([milestone](https://github.com/gneeek/tdf26/milestone/15?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.1))
 - **v0.4.0** - Theme, navigation, competition system, introduction content ([milestone](https://github.com/gneeek/tdf26/milestone/14?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v040---theme-navigation-competition-system))
 - **v0.3.0** - Testing and CI ([release](https://github.com/gneeek/tdf26/releases/tag/v0.3.0))
