@@ -1,12 +1,10 @@
 # Roadmap
 
-Last updated: v0.4.2 (2026-04-04)
+Last updated: v0.4.3 (2026-04-04)
 
-## Now - v0.4.3
+## Now
 
-**Goal: Publishing polish** - Fix rough edges that readers will hit as entries start publishing.
-
-[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+publishing-polish%22)
+Planning next release.
 
 ## Next
 
@@ -22,6 +20,7 @@ Last updated: v0.4.2 (2026-04-04)
 
 ## Completed
 
+- **v0.4.3** - Publishing polish ([milestone](https://github.com/gneeek/tdf26/milestone/17?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.3))
 - **v0.4.2** - CI safety net ([milestone](https://github.com/gneeek/tdf26/milestone/16?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.2))
 - **v0.4.1** - Mobile-ready ([milestone](https://github.com/gneeek/tdf26/milestone/15?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.1))
 - **v0.4.0** - Theme, navigation, competition system, introduction content ([milestone](https://github.com/gneeek/tdf26/milestone/14?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v040---theme-navigation-competition-system))
