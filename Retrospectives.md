@@ -4,6 +4,8 @@
 
 Released 2026-04-04. 15 issues across colour theme, navigation, jersey competition system, introduction content, and stats snapshots.
 
+[Milestone](https://github.com/gneeek/tdf26/milestone/14?closed=1) | [Release notes](https://github.com/gneeek/tdf26/releases/tag/v0.4.0)
+
 ### What went well
 
 - **Velocity** - 15 issues shipped in a single session. The one-issue-per-PR workflow kept things reviewable and merge-ready.
