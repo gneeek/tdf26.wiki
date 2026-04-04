@@ -16,6 +16,7 @@ Colour theme, navigation, and the jersey competition system.
 - [ ] [#159](https://github.com/gneeek/tdf26/issues/159) Generate segment race narrative for publish pipeline
 - [ ] [#155](https://github.com/gneeek/tdf26/issues/155) Add competition rules section to the site
 - [ ] [#160](https://github.com/gneeek/tdf26/issues/160) Refine typography - font sizes, heading weight, letter spacing
+- [ ] [#161](https://github.com/gneeek/tdf26/issues/161) Include published introduction content in site
 
 Parent issue: [#65](https://github.com/gneeek/tdf26/issues/65) Track and display jersey awards in rider standings
 
