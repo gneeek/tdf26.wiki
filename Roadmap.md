@@ -1,18 +1,24 @@
 # Roadmap
 
-Last updated: v0.3.0 (2026-04-04)
+Last updated: post v0.3.0 (2026-04-04)
 
-## Now
+## Now - v0.4.0
 
-Work in progress or about to start.
+Colour theme, navigation, and the jersey competition system.
 
-- [#55](https://github.com/gneeek/tdf26/issues/55) Select a colour theme for the site
-- [#133](https://github.com/gneeek/tdf26/issues/133) Add entries dropdown menu in header bar
-- [#65](https://github.com/gneeek/tdf26/issues/65) Track and display jersey awards in rider standings
+- [x] [#152](https://github.com/gneeek/tdf26/issues/152) Add roadmap link to README
+- [x] [#153](https://github.com/gneeek/tdf26/issues/153) Review and update project README
+- [ ] [#55](https://github.com/gneeek/tdf26/issues/55) Select a colour theme for the site
+- [ ] [#133](https://github.com/gneeek/tdf26/issues/133) Add entries dropdown menu in header bar
+- [ ] [#156](https://github.com/gneeek/tdf26/issues/156) Define sprint and climbing point locations across segments
+- [ ] [#157](https://github.com/gneeek/tdf26/issues/157) Calculate rider points from daily logs and point locations
+- [ ] [#158](https://github.com/gneeek/tdf26/issues/158) Display jersey awards in rider dashboard
+- [ ] [#159](https://github.com/gneeek/tdf26/issues/159) Generate segment race narrative for publish pipeline
+- [ ] [#155](https://github.com/gneeek/tdf26/issues/155) Add competition rules section to the site
+
+Parent issue: [#65](https://github.com/gneeek/tdf26/issues/65) Track and display jersey awards in rider standings
 
 ## Next
-
-Planned for upcoming releases.
 
 - CI validation exercise - verify CI catches regressions before opening to contributors
 - [#24](https://github.com/gneeek/tdf26/issues/24) Mobile-responsive refinements across all components
@@ -20,8 +26,6 @@ Planned for upcoming releases.
 - [#134](https://github.com/gneeek/tdf26/issues/134) Add build smoke test to CI to catch breaking dependency upgrades
 
 ## Later
-
-Ideas and enhancements for future consideration.
 
 - [#57](https://github.com/gneeek/tdf26/issues/57) Add current pro cycling races from ProCyclingStats
 - [#51](https://github.com/gneeek/tdf26/issues/51) Admin page - POI editor for custom map layers
