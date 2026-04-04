@@ -20,3 +20,4 @@ More content on philosophy and principles to follow.
 
 - [Roadmap](Roadmap) - Current goals, next steps, and completed milestones
 - [Retrospectives](Retrospectives) - Post-release reviews and lessons learned
+- [Claude Code Configuration](Claude-Code-Configuration) - Gitflow rules, workflow, and project specification
