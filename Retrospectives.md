@@ -13,6 +13,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.1.0 - v1.1.1 | 2026-04-05 | Post-launch polish | [Retro v1.1.0-v1.1.1](Retro-v1.1.0-v1.1.1) |
 | v1.0.0-rc | 2026-04-05 | Release candidate polish | [Retro v1.0.0-rc](Retro-v1.0.0-rc) |
 | v0.8.0 - v0.9.0 | 2026-04-05 | Segment alignment and rider experience | [Retro v0.8.0-v0.9.0](Retro-v0.8.0-v0.9.0) |
 | v0.5.0 - v0.6.0 | 2026-04-04 | Streamlined workflow and content enrichment | [Retro v0.5.0-v0.6.0](Retro-v0.5.0-v0.6.0) |
