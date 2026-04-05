@@ -1,14 +1,10 @@
 # Roadmap
 
-Last updated: v0.7.0 (2026-04-05)
+Last updated: v0.8.0 (2026-04-05)
 
-## Now - v0.8.0 (planning)
+## Now
 
-**Goal: Align segments with daily cap rules** - Change from 26 equal segments to 27 alternating segments (6km odd, 8km even, ~2.8km final) to better match the 2km daily cap with carry-over.
-
-**Status: In planning** - This is a substantial change touching segment data, elevation profiles, entry content, competition points, and multiple components.
-
-[View issues](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+segment-alignment%22)
+Planning next release.
 
 ## Next
 
@@ -24,6 +20,7 @@ Last updated: v0.7.0 (2026-04-05)
 
 ## Completed
 
+- **v0.8.0** - Align segments with daily cap rules - 27 alternating segments ([milestone](https://github.com/gneeek/tdf26/milestone/22?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.8.0))
 - **v0.7.0** - Improve publishing process ([milestone](https://github.com/gneeek/tdf26/milestone/21?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.7.0))
 - **v0.6.1** - Further content enrichment ([milestone](https://github.com/gneeek/tdf26/milestone/20?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.6.2))
 - **v0.6.0** - Content enrichment ([milestone](https://github.com/gneeek/tdf26/milestone/19?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.6.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retrospectives#v050---v060---streamlined-workflow-and-content-enrichment))
