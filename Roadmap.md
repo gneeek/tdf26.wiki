@@ -2,9 +2,11 @@
 
 Last updated: v0.8.0 (2026-04-05)
 
-## Now
+## Now - v0.9.0
 
-Planning next release.
+**Goal: Rider experience and visual polish** - Make the rider competition more visible, polished, and engaging.
+
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+rider-experience%22)
 
 ## Next
 
