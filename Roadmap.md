@@ -2,9 +2,11 @@
 
 Last updated: v0.9.0 (2026-04-05)
 
-## Now
+## Now - v1.0.0-rc
 
-Planning next release.
+**Goal: Release candidate** - Polish and correct for public sharing. Fix rough edges, no new features.
+
+[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+release-candidate%22)
 
 ## Next
 
