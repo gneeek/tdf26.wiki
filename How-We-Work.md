@@ -1,0 +1,73 @@
+# How We Work
+
+Principles and practices for this project. These have been developed through retrospectives and refined over multiple release cycles.
+
+## Goals
+
+Five goals guide prioritization, in order:
+
+1. **Reader experience** - A positive reader experience is the point of the whole project. Seamless, intuitive navigation, good experience in mobile, tablet and desktop forms, fast browsing, relevant content and quality over quantity.
+
+2. **Content quality** - Every page should make sense, bring new high quality information without overwhelm, well integrated into the wider publicly licensed web, and be dependable while also delighting. Content should be high quality - fact checked, tested, and should have deep interconnected context.
+
+3. **Publisher experience** - The goals of reader experience and content quality should be improved by the publishing process.
+
+4. **Developer experience** - Small batches and fast cycle time lead to incremental and continuous improvement. A portion of every release cycle should focus on improving developer experience, tighten the cycle, reduce time to feedback, keep technical debt in check. Maintain and improve the ability to respond to change, so that new circumstances can be responded to quickly.
+
+5. **Process and skills improvement** - This project should work as a process of specification by example. The ultimate success of this project, after delivering a good reader experience, should be measured on the ability to use what is learned by doing in other unrelated projects.
+
+## Work Loops
+
+Three modes of work, applied in recurring loops:
+
+1. **Choosing problems to solve** - The planning process. What matters most right now? Which goals are served? What do we say no to?
+2. **Choosing how to solve problems** - Solution exploration and prioritization. What approaches exist? What are the trade-offs? What fits the constraints?
+3. **Choosing how to deliver** - Specific technology, tools, and developer workflow. How do we build it, test it, ship it?
+
+These are distinct decisions that shouldn't be conflated. Jumping to delivery before understanding the problem or exploring solutions leads to wasted effort. Each mode loops - new information from delivery feeds back into problem selection.
+
+## Release Planning
+
+- Each release has 1-3 goals defined upfront. Goals are sentences, not issue titles.
+- Only add issues that directly serve a goal. New discoveries become issues for a future release.
+- Every release cycle must include some continuous improvement - either developer experience or process improvement.
+- Issue titles state the problem, not the solution (e.g. "Site is hard to use on mobile" not "Add responsive CSS").
+- Write goals on the [Roadmap](Roadmap) under the "Now" section.
+
+## PR Workflow
+
+- Feature branches merge directly to `main` via PR. There is no dev branch.
+- One issue at a time. Create a separate PR for each issue.
+- Wait for approval and testing before merging and proceeding to the next issue.
+- Never push directly to `main`.
+
+### Picking up an issue
+
+1. Assign the issue.
+2. Add acceptance criteria as a checkbox list in the issue body.
+3. Comment with the planned approach.
+4. If `test-first` label: write failing tests first.
+5. Create a feature branch, implement, open PR.
+
+### After merge
+
+- Tag every PR merge with an incremented version (e.g. v1.1.1, v1.1.2).
+- Delete the feature branch (local and remote).
+- Close the issue with a comment.
+- Update the [Roadmap](Roadmap) after releasing.
+
+## Retrospectives
+
+- Review after each milestone release.
+- Four sections: what went well, what was challenging, what we learned, what we lack.
+- Draft the retro, review together, then publish to the wiki.
+- Act on findings - retro items become issues, workflow rules, or memory entries.
+- See [Retrospectives](Retrospectives) for the full index.
+
+## Conventions
+
+- Avoid emdash characters everywhere - issue titles, PR titles, release notes, commit messages, blog entry content. Use regular hyphens or plain text.
+- Prefer "main" over "master" for branch names, file names, and variables.
+- Check Node/Python versions match project targets before starting work.
+- Verify PR merges via the GitHub API before proceeding with post-merge steps.
+- Preview production-only components (`nuxt build` + preview) before merging visual PRs.
