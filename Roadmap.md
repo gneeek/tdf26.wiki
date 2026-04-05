@@ -1,10 +1,14 @@
 # Roadmap
 
-Last updated: v0.7.0 (2026-04-04)
+Last updated: v0.7.0 (2026-04-05)
 
-## Now
+## Now - v0.8.0 (planning)
 
-Planning next release.
+**Goal: Align segments with daily cap rules** - Change from 26 equal segments to 27 alternating segments (6km odd, 8km even, ~2.8km final) to better match the 2km daily cap with carry-over.
+
+**Status: In planning** - This is a substantial change touching segment data, elevation profiles, entry content, competition points, and multiple components.
+
+[View issues](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+segment-alignment%22)
 
 ## Next
 
