@@ -1,12 +1,10 @@
 # Roadmap
 
-Last updated: v0.8.0 (2026-04-05)
+Last updated: v0.9.0 (2026-04-05)
 
-## Now - v0.9.0
+## Now
 
-**Goal: Rider experience and visual polish** - Make the rider competition more visible, polished, and engaging.
-
-[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+rider-experience%22)
+Planning next release.
 
 ## Next
 
@@ -22,6 +20,7 @@ Last updated: v0.8.0 (2026-04-05)
 
 ## Completed
 
+- **v0.9.0** - Rider experience and visual polish ([milestone](https://github.com/gneeek/tdf26/milestone/23?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.9.0))
 - **v0.8.0** - Align segments with daily cap rules - 27 alternating segments ([milestone](https://github.com/gneeek/tdf26/milestone/22?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.8.0))
 - **v0.7.0** - Improve publishing process ([milestone](https://github.com/gneeek/tdf26/milestone/21?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.7.0))
 - **v0.6.1** - Further content enrichment ([milestone](https://github.com/gneeek/tdf26/milestone/20?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.6.2))
