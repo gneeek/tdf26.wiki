@@ -1,12 +1,10 @@
 # Roadmap
 
-Last updated: v0.9.0 (2026-04-05)
+Last updated: v1.0.0-rc (2026-04-05)
 
-## Now - v1.0.0-rc
+## Now
 
-**Goal: Release candidate** - Polish and correct for public sharing. Fix rough edges, no new features.
-
-[View progress](https://github.com/gneeek/tdf26/issues?q=label%3A%22goal%3A+release-candidate%22)
+v1.0.0-rc shipped. Planning v1.0.0 and beyond.
 
 ## Next
 
@@ -22,6 +20,7 @@ Last updated: v0.9.0 (2026-04-05)
 
 ## Completed
 
+- **v1.0.0-rc** - Release candidate - polish for public sharing ([milestone](https://github.com/gneeek/tdf26/milestone/24?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v1.0.0-rc))
 - **v0.9.0** - Rider experience and visual polish ([milestone](https://github.com/gneeek/tdf26/milestone/23?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.9.0))
 - **v0.8.0** - Align segments with daily cap rules - 27 alternating segments ([milestone](https://github.com/gneeek/tdf26/milestone/22?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.8.0))
 - **v0.7.0** - Improve publishing process ([milestone](https://github.com/gneeek/tdf26/milestone/21?closed=1) | [release](https://github.com/gneeek/tdf26/releases/tag/v0.7.0))
