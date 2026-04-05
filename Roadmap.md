@@ -4,22 +4,39 @@ Last updated: v1.1.1 (2026-04-05)
 
 ## Now
 
-**v1.2.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
-- #57 - Live pro cycling race data
-- #258 - Rider markers on map show jersey
+**v1.2.0 - Reader experience** ([milestone](https://github.com/gneeek/tdf26/milestone/27))
+- #286 - Sticky nav
+- #282 - Clickable entry cards
+- #287 - Show StageDetails in dev mode (DX)
+- #288 - Stale branch cleanup (DX)
+
+## Next
+
+**v1.3.0 - Publisher experience** ([milestone](https://github.com/gneeek/tdf26/milestone/28)) — target before April 14 (second publisher onboarding)
+- #283 - Image validation before publishing
+- #285 - Attractions links + image picker matching
+- #289 - Fix local ESLint (DX)
 
 ## Later
 
-**v1.3.0 - Admin Tooling** ([milestone](https://github.com/gneeek/tdf26/milestone/11))
+**v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
+- #57 - Live pro cycling race data
+- #258 - Rider markers on map show jersey
+
+**v1.5.0 - Admin Tooling** ([milestone](https://github.com/gneeek/tdf26/milestone/11))
 - #51 - POI editor
 - #71 - Site settings editor
 - #73 - Publish schedule editor
 
 **Accessibility** - WCAG accessibility audit and remediation across all pages and components.
 
+## Ongoing
+
+- #284 - Foreshadowed content delivery (tracked as entries are written)
+
 ## Completed
 
-- **v1.1.1** - Fix completed towns/climbs readability ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.1))
+- **v1.1.1** - Fix completed towns/climbs readability ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.1.0-v1.1.1))
 - **v1.1.0** - Post-launch polish - jersey composable, completed towns/climbs, test coverage ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.0))
 - **v1.0.0** - First public release ([release](https://github.com/gneeek/tdf26/releases/tag/v1.0.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.0.0-rc))
 - **v0.9.0** - Rider experience and visual polish ([release](https://github.com/gneeek/tdf26/releases/tag/v0.9.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v0.8.0-v0.9.0))
