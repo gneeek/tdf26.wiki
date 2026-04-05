@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: v1.1.0 (2026-04-05)
+Last updated: v1.1.1 (2026-04-05)
 
 ## Now
 
@@ -19,6 +19,7 @@ Last updated: v1.1.0 (2026-04-05)
 
 ## Completed
 
+- **v1.1.1** - Fix completed towns/climbs readability ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.1))
 - **v1.1.0** - Post-launch polish - jersey composable, completed towns/climbs, test coverage ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.0))
 - **v1.0.0** - First public release ([release](https://github.com/gneeek/tdf26/releases/tag/v1.0.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.0.0-rc))
 - **v0.9.0** - Rider experience and visual polish ([release](https://github.com/gneeek/tdf26/releases/tag/v0.9.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v0.8.0-v0.9.0))
