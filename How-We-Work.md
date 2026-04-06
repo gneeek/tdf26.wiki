@@ -71,3 +71,13 @@ These are distinct decisions that shouldn't be conflated. Jumping to delivery be
 - Check Node/Python versions match project targets before starting work.
 - Verify PR merges via the GitHub API before proceeding with post-merge steps.
 - Preview production-only components (`nuxt build` + preview) before merging visual PRs.
+
+## z-index Layering
+
+Components use these z-index tiers. When adding a new positioned element, use the appropriate tier.
+
+| z-index | Usage |
+|---------|-------|
+| ~400-1000 | Leaflet map tiles and controls (set by Leaflet internally) |
+| 1100 | Sticky header (`layouts/default.vue`) |
+| 1200 | Fullscreen overlays - map, elevation profile, rider standings |
