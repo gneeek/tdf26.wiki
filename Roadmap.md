@@ -1,18 +1,8 @@
 # Roadmap
 
-Last updated: v1.2.0 (2026-04-06)
+Last updated: v1.3.0 (2026-04-07)
 
 ## Now
-
-**v1.3.0 - Publisher experience** ([milestone](https://github.com/gneeek/tdf26/milestone/28)) — target before April 14 (second publisher onboarding)
-
-Prepare the publishing workflow for a second human publisher. Guardrails that prevent incomplete content from shipping, better tooling for finding and matching images to attractions, and local linting so contributors get fast feedback.
-
-- Every published entry has at least one image
-- Image picker helps editors find images that match nearby attractions
-- ESLint runs locally without errors
-
-## Next
 
 **v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
@@ -39,6 +29,7 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.3.0** - Publisher experience - image validation, attraction links, image picker search suggestions ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.0))
 - **v1.2.0** - Reader experience - sticky nav, clickable entry cards, consistent fullscreen overlays ([release](https://github.com/gneeek/tdf26/releases/tag/v1.2.0))
 - **v1.1.1** - Fix completed towns/climbs readability ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.1.0-v1.1.1))
 - **v1.1.0** - Post-launch polish - jersey composable, completed towns/climbs, test coverage ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.0))
