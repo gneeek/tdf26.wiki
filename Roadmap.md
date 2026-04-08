@@ -1,18 +1,8 @@
 # Roadmap
 
-Last updated: v1.3.1 (2026-04-08)
+Last updated: v1.3.2 (2026-04-08)
 
 ## Now
-
-**v1.3.2 - Content Licensing** ([milestone](https://github.com/gneeek/tdf26/milestone/30))
-
-Add proper licensing for blog content and ensure image attribution meets Creative Commons compliance requirements. Should be resolved before publishing more entries with Wikimedia images.
-
-- Dual license: Apache 2.0 for code, Creative Commons for entry content
-- Structured image attribution with linked author, license, and source
-- Existing images audited and backfilled
-
-## Next
 
 **v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
@@ -39,6 +29,7 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.3.2** - Content licensing - dual license, structured image attribution for CC compliance ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.2))
 - **v1.3.1** - Maintenance - dependency updates, vitest and marked ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.1))
 - **v1.3.0** - Publisher experience - image validation, attraction links, image picker search suggestions ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.0))
 - **v1.2.0** - Reader experience - sticky nav, clickable entry cards, consistent fullscreen overlays ([release](https://github.com/gneeek/tdf26/releases/tag/v1.2.0))
