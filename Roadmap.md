@@ -1,8 +1,18 @@
 # Roadmap
 
-Last updated: v1.3.0 (2026-04-07)
+Last updated: v1.3.0 (2026-04-08)
 
 ## Now
+
+**v1.3.1 - Maintenance** ([milestone](https://github.com/gneeek/tdf26/milestone/29))
+
+Keep dependencies current and fix known bugs. Patch updates for test toolchain, evaluate marked major version, fix broken admin edit button.
+
+- Dependencies patched and evaluated for breaking changes
+- Admin riders page edit button works
+- Test suite passes on updated dependencies
+
+## Next
 
 **v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
