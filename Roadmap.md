@@ -1,18 +1,8 @@
 # Roadmap
 
-Last updated: v1.3.0 (2026-04-08)
+Last updated: v1.3.1 (2026-04-08)
 
 ## Now
-
-**v1.3.1 - Maintenance** ([milestone](https://github.com/gneeek/tdf26/milestone/29))
-
-Keep dependencies current and fix known bugs. Patch updates for test toolchain, evaluate marked major version, fix broken admin edit button.
-
-- Dependencies patched and evaluated for breaking changes
-- Admin riders page edit button works
-- Test suite passes on updated dependencies
-
-## Next
 
 **v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
@@ -39,6 +29,7 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.3.1** - Maintenance - dependency updates, vitest and marked ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.1))
 - **v1.3.0** - Publisher experience - image validation, attraction links, image picker search suggestions ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.0))
 - **v1.2.0** - Reader experience - sticky nav, clickable entry cards, consistent fullscreen overlays ([release](https://github.com/gneeek/tdf26/releases/tag/v1.2.0))
 - **v1.1.1** - Fix completed towns/climbs readability ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.1.0-v1.1.1))
