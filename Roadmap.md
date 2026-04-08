@@ -1,8 +1,14 @@
 # Roadmap
 
-Last updated: v1.3.2 (2026-04-08)
+Last updated: v1.3.3 (2026-04-08)
 
 ## Now
+
+**v1.3.4 - Segment 1 content** ([milestone](https://github.com/gneeek/tdf26/milestone/32))
+
+Update segment 1 entry with improved narrative, images, and fact-checked content.
+
+## Next
 
 **v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
@@ -29,6 +35,7 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.3.3** - Snapshot consistency - dataCutoff field, map uses snapshot data, stats recalculated from filtered log ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.3))
 - **v1.3.2** - Content licensing - dual license, structured image attribution for CC compliance ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.2))
 - **v1.3.1** - Maintenance - dependency updates, vitest and marked ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.1))
 - **v1.3.0** - Publisher experience - image validation, attraction links, image picker search suggestions ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.0))
