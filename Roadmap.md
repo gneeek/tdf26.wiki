@@ -4,9 +4,9 @@ Last updated: v1.3.3 (2026-04-08)
 
 ## Now
 
-**v1.3.4 - Segment 1 content** ([milestone](https://github.com/gneeek/tdf26/milestone/32))
+**v1.3.4 - Segment 2 content** ([milestone](https://github.com/gneeek/tdf26/milestone/32))
 
-Update segment 1 entry with improved narrative, images, and fact-checked content.
+Write and publish segment 2 entry (km 8-14, south of Brive toward Turenne).
 
 ## Next
 
