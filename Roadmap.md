@@ -1,29 +1,36 @@
 # Roadmap
 
-Last updated: v1.3.3 (2026-04-08)
+Last updated: v1.3.4 (2026-04-09)
 
 ## Now
 
-**v1.3.4 - Segment 2 content** ([milestone](https://github.com/gneeek/tdf26/milestone/32))
+**v1.4.0 - Segment 3 + polish** ([milestone](https://github.com/gneeek/tdf26/milestone/33))
 
-Write and publish segment 2 entry (km 8-14, south of Brive toward Turenne).
+Write segment 3 entry (Turenne), fix reader-facing bugs found during segment 2 publishing, and review foreshadowed content.
+
+- Segment 3 narrative content with research-driven detail
+- Mobile fullscreen stats usable without horizontal scrolling
+- Town positions audited against route data
+- PowerStats gradient display clear for both uphill and downhill segments
+- Foreshadowed content reviewed for segment 3 relevance
 
 ## Next
 
-**v1.4.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
+**v1.4.1 - Developer experience** ([milestone](https://github.com/gneeek/tdf26/milestone/34))
 
-Enrich the site with live cycling data and show jersey competition on the map. Most valuable closer to the Tour in July.
+Pre-publish verification, production version indicator, and CLAUDE.md refactor for portability.
 
-- Live pro cycling race results during the publication window
-- Rider markers on the map show which jersey they hold
+- Build-and-preview step before deploy, plus CI tests for rendered pages
+- Version indicator visible in production
+- Agent-readable project context in portable .agent/ directory
 
-**v1.5.0 - Admin Tooling** ([milestone](https://github.com/gneeek/tdf26/milestone/11))
+**v1.5.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
-Improve the admin interface for managing map content, site settings, and publish scheduling.
+Live race data, map jersey markers, and daily rider distance visibility. Most valuable closer to the Tour in July.
 
-- POI editor for custom map layers
-- Site settings editor
-- Publish schedule editor
+**v1.6.0 - Admin Tooling** ([milestone](https://github.com/gneeek/tdf26/milestone/11))
+
+POI editor, site settings editor, publish schedule editor.
 
 ## Later
 
@@ -35,20 +42,12 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.3.4** - Segment 2 content, gradient fix, dataCutoff bug fix, CI draft check fix ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.4) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.3.1-v1.3.4))
 - **v1.3.3** - Snapshot consistency - dataCutoff field, map uses snapshot data, stats recalculated from filtered log ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.3))
 - **v1.3.2** - Content licensing - dual license, structured image attribution for CC compliance ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.2))
 - **v1.3.1** - Maintenance - dependency updates, vitest and marked ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.1))
-- **v1.3.0** - Publisher experience - image validation, attraction links, image picker search suggestions ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.0))
-- **v1.2.0** - Reader experience - sticky nav, clickable entry cards, consistent fullscreen overlays ([release](https://github.com/gneeek/tdf26/releases/tag/v1.2.0))
-- **v1.1.1** - Fix completed towns/climbs readability ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.1.0-v1.1.1))
-- **v1.1.0** - Post-launch polish - jersey composable, completed towns/climbs, test coverage ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.0))
+- **v1.3.0** - Publisher experience - image validation, attraction links, image picker search suggestions ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.3.0))
+- **v1.2.0** - Reader experience - sticky nav, clickable entry cards, consistent fullscreen overlays ([release](https://github.com/gneeek/tdf26/releases/tag/v1.2.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.2.0))
+- **v1.1.0-v1.1.1** - Post-launch polish - jersey composable, completed towns/climbs, test coverage ([release](https://github.com/gneeek/tdf26/releases/tag/v1.1.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.1.0-v1.1.1))
 - **v1.0.0** - First public release ([release](https://github.com/gneeek/tdf26/releases/tag/v1.0.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.0.0-rc))
-- **v0.9.0** - Rider experience and visual polish ([release](https://github.com/gneeek/tdf26/releases/tag/v0.9.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v0.8.0-v0.9.0))
-- **v0.8.0** - Align segments with daily cap rules ([release](https://github.com/gneeek/tdf26/releases/tag/v0.8.0))
-- **v0.7.0** - Improve publishing process ([release](https://github.com/gneeek/tdf26/releases/tag/v0.7.0))
-- **v0.6.0-v0.6.1** - Content enrichment ([release](https://github.com/gneeek/tdf26/releases/tag/v0.6.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v0.5.0-v0.6.0))
-- **v0.5.0-v0.5.3** - Reduce release friction ([release](https://github.com/gneeek/tdf26/releases/tag/v0.5.0))
-- **v0.4.0-v0.4.3** - Theme, navigation, competition system ([release](https://github.com/gneeek/tdf26/releases/tag/v0.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v0.4.0))
-- **v0.3.0** - Testing and CI ([release](https://github.com/gneeek/tdf26/releases/tag/v0.3.0))
-- **v0.2.0-v0.2.1** - Map enhancements, test frameworks
-- **v0.1.0** and earlier - Data pipeline, rider stats, publishing, UI foundations
+- **v0.9.0** and earlier - see [release history](https://github.com/gneeek/tdf26/releases)
