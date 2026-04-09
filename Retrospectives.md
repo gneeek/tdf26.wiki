@@ -13,6 +13,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.3.1 - v1.3.4 | 2026-04-08 | Maintenance through segment 2 | [Retro v1.3.1-v1.3.4](Retro-v1.3.1-v1.3.4) |
 | v1.3.0 | 2026-04-07 | Publisher experience | [Retro v1.3.0](Retro-v1.3.0) |
 | v1.2.0 | 2026-04-06 | Reader experience | [Retro v1.2.0](Retro-v1.2.0) |
 | v1.1.0 - v1.1.1 | 2026-04-05 | Post-launch polish | [Retro v1.1.0-v1.1.1](Retro-v1.1.0-v1.1.1) |
