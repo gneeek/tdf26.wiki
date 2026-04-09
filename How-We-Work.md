@@ -32,7 +32,8 @@ These are distinct decisions that shouldn't be conflated. Jumping to delivery be
 - Only add issues that directly serve a goal. New discoveries become issues for a future release.
 - Every release cycle must include some continuous improvement - either developer experience or process improvement.
 - Issue titles state the problem, not the solution (e.g. "Site is hard to use on mobile" not "Add responsive CSS").
-- Write goals on the [Roadmap](Roadmap) under the "Now" section.
+- Write goals on the [Roadmap](Roadmap) under the "Now" section. Describe outcomes, not issue numbers.
+- Order DX issues first in each release so tooling improvements are available for the rest of the work.
 
 ## PR Workflow
 
@@ -64,6 +65,24 @@ These are distinct decisions that shouldn't be conflated. Jumping to delivery be
 - Act on findings - retro items become issues, workflow rules, or memory entries.
 - See [Retrospectives](Retrospectives) for the full index.
 
+## Content Writing
+
+For blog entry content, follow this workflow:
+
+1. **Research** - Explore 4-6 topic areas specific to the segment (history, geology, cycling, culture, food)
+2. **Discuss** - Present findings as bullet points, decide what to emphasize or drop
+3. **Draft** - Write the entry based on agreed topics
+4. **Review** - Check on the dev server before publishing
+
+Research-driven content with specific, verifiable details (dates, statistics, named places) produces entries that feel authoritative rather than generic.
+
+## Publishing
+
+- The publish script (`scripts/publish.sh`) handles stats, points, snapshots, weather, image validation, build, and deploy
+- Each entry has a `dataCutoff` frontmatter field that freezes rider data at a specific date. Set once by the editor at first publish. Republishing to fix text or images does not change rider data.
+- Image validation prompts interactively if an entry has no images. Confirming sets `imagesOptional: true` in frontmatter.
+- Preview the built site before deploying, especially after data or frontmatter changes.
+
 ## Conventions
 
 - Avoid emdash characters everywhere - issue titles, PR titles, release notes, commit messages, blog entry content. Use regular hyphens or plain text.
@@ -71,6 +90,7 @@ These are distinct decisions that shouldn't be conflated. Jumping to delivery be
 - Check Node/Python versions match project targets before starting work.
 - Verify PR merges via the GitHub API before proceeding with post-merge steps.
 - Preview production-only components (`nuxt build` + preview) before merging visual PRs.
+- Don't embed Python regex backreferences in bash-embedded Python strings - use string splitting instead.
 
 ## z-index Layering
 

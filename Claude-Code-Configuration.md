@@ -1,64 +1,50 @@
 # Claude Code Configuration
 
-This page documents how Claude Code is configured for this project. These files guide Claude's behaviour when working on the codebase.
-
-## Gitflow and Workflow Rules
-
-The following rules are stored in Claude's memory and applied across all conversations.
-
-### Release planning
-- Each release has 1-3 goals defined upfront. Goals are sentences, not issue titles (e.g. "Make the site work well on mobile").
-- Only add issues that directly serve a goal. New discoveries become issues for a future release.
-- Create a GitHub label per release goal (e.g. `goal: mobile-ready`). Tag issues with the goal label so progress is visible from the label filter without updating the wiki.
-- If an issue needs the `test-first` label, it's too heavy for a purely visual/UX release - move it to the next release.
-- Write goals on the wiki roadmap page under the "Now" section.
-
-### Issue conventions
-- Issue titles should state the problem, not prescribe the solution (e.g. "Site is hard to use on mobile" not "Add responsive CSS").
-- Rename issues to problem statements when picking them up if they currently prescribe solutions.
-- Make sure milestones are set correctly on issues being worked on.
-
-### Picking up an issue
-1. Assign the issue and set status to in-progress in GitHub.
-2. Edit the issue body to add acceptance criteria as a checkbox list.
-3. Add a comment with the planned approach.
-4. If `test-first` label: write failing tests first, merge to a WIP branch before implementing.
-5. Create a feature branch, implement, PR, review.
-
-### Branch and PR workflow
-- Feature branches merge directly to `main` via PR. There is no dev branch.
-- Create a feature branch per issue from main (e.g., `feature/issue-7-split-gpx`).
-- Open a PR to `main` for Justin's review.
-- NEVER push directly to `main` - always use PRs.
-- When a PR is merged, close the corresponding GitHub issue with a comment.
-- When pushing additional commits to a PR, always add a PR comment explaining what changed and why.
-- Prefix all GitHub PR/issue comments with `**[Claude]:**` so it's clear which comments are from Claude vs Justin.
-
-### Release process
-- To release: tag main, create GitHub release, deploy, update wiki.
-- No separate release branch or merge step needed.
-- Update the Roadmap wiki page after releasing.
-- Add a retrospective to the wiki Retrospectives page.
-- Review: did coverage go up or down this release?
-
-### Naming conventions
-- Avoid emdash characters everywhere - issue titles, PR titles, release notes, commit messages, comments.
-- Prefer "main" instead of "master" when naming files, branches, variables.
-
-### Environment
-- Verify local Node/Python versions match project targets before starting work.
+This page documents how Claude Code is configured for this project. Workflow rules and practices are documented in [How We Work](How-We-Work) - this page covers Claude-specific configuration.
 
 ## CLAUDE.md (Project Specification)
 
-The full project specification is maintained in [CLAUDE.md](https://github.com/gneeek/tdf26/blob/main/CLAUDE.md) in the repository root. It contains:
+The full project specification is maintained in [CLAUDE.md](https://github.com/gneeek/tdf26/blob/main/CLAUDE.md) in the repository root. It is read by Claude Code at the start of every conversation.
 
-- Project overview and four pillars (route data, static site, rider stats, publish pipeline)
-- Tech stack details
-- Directory structure
-- Phase-by-phase specification (data pipeline, site scaffold, rider stats, publishing)
-- Publication schedule
-- Content topics per entry
-- Known waypoints and climbs
-- References for cycling history, image sources, and cultural content
+Note: CLAUDE.md is currently 542 lines and planned for refactoring (#309) into a table of contents pointing to focused files in a portable `.agent/` directory.
 
-This file is read by Claude Code at the start of every conversation and serves as the primary specification.
+## Memory System
+
+Claude Code maintains persistent memories in the project memory directory. These carry context across conversations:
+
+**Feedback memories** (guide behaviour):
+- Git workflow - branch strategy, PR process, release planning rules
+- Production preview - build and preview before merging visual PRs
+- Content workflow - research-then-discuss-then-draft for entry content
+- Environment check - verify Node/Python versions before work
+- PR merge verification - check via GitHub API, don't trust reports
+- Roadmap style - describe goals and outcomes, not issue numbers
+- Work loops - three modes: problem selection, solution exploration, delivery
+- No regex in bash Python - backreferences produce control characters
+
+**Project memories:**
+- Five project goals and their priority order
+- Publication schedule (Sun/Wed mornings)
+- Deployment target (OVH VM via SSH)
+- Second publisher onboarding (after April 14)
+
+**Reference memories:**
+- Pro peloton descent speeds at various gradients
+
+## Labels
+
+| Label | Color | Purpose |
+|-------|-------|---------|
+| `content` | Light blue | Blog entry text, images, and narrative |
+| `process` | Light purple | Development process, tooling, and workflow |
+| `test-first` | - | Issues requiring red-green-refactor |
+| `priority: low` | - | Deferred, revisit later |
+| `goal: *` | - | Per-release goal tracking |
+
+## Claude-Specific Conventions
+
+- Prefix all GitHub PR/issue comments with `**[Claude]:**`
+- When Justin says "check for comments", scan all open PRs and issues for new comments
+- After creating a PR, proactively check CI status if waiting 2-3 minutes without a response
+- Stop the dev server before running `npm rebuild` on native modules
+- Check `git branch --show-current` before committing to avoid landing on main
