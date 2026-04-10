@@ -1,8 +1,22 @@
 # Roadmap
 
-Last updated: v1.3.4 (2026-04-09)
+Last updated: v1.3.5 planning (2026-04-10)
 
 ## Now
+
+**v1.3.5 - Unfold v1** ([milestone](https://github.com/gneeek/tdf26/milestone/35))
+
+Ship first version of unfold, a separate repository and GitHub Pages site for portable practices refined through this project. Single fleshed-out home page with philosophy and principles section; three stub pages for future drafts. Metablog dialogues move from tdf26 to unfold/notes/.
+
+- unfold repo exists with Jekyll and GitHub Pages enabled
+- Home page with philosophy section aligned with wiki Home.md
+- Three stub pages for five goals, work loops, PR workflow
+- Three notes entries migrated from tdf26 metablog/
+- tdf26 wiki and MEMORY.md point at unfold for portable practices
+
+Remaining three content pages queued for v1.3.6 and later. Unblocks #329 (publish pipeline principles) and reduces #309 scope before v1.4.1.
+
+## Next
 
 **v1.4.0 - Segment 3 + polish** ([milestone](https://github.com/gneeek/tdf26/milestone/33))
 
@@ -14,15 +28,13 @@ Write segment 3 entry (Turenne), fix reader-facing bugs found during segment 2 p
 - PowerStats gradient display clear for both uphill and downhill segments
 - Foreshadowed content reviewed for segment 3 relevance
 
-## Next
-
 **v1.4.1 - Developer experience** ([milestone](https://github.com/gneeek/tdf26/milestone/34))
 
-Pre-publish verification, production version indicator, and CLAUDE.md refactor for portability.
+Pre-publish verification, production version indicator, and reduced-scope agent context refactor.
 
 - Build-and-preview step before deploy, plus CI tests for rendered pages
 - Version indicator visible in production
-- Agent-readable project context in portable .agent/ directory
+- `.agent/` directory with thin stubs pointing at unfold (portable practices) and wiki (project-specific); full CLAUDE.md migration not required as part of #309 after v1.3.5
 
 **v1.5.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
