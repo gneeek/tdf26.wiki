@@ -8,6 +8,8 @@ This project is an experiment in designing and testing a Claude Code-based workf
 
 The project serves as a living example of how a solo developer can collaborate with an AI coding agent to build, ship, and maintain a real application, while developing reusable workflow patterns that others can adopt.
 
+Reflective writing about the practice itself, portable patterns that may generalize beyond this project, and notes about working with Claude Code live at [unfold](https://gneeek.github.io/unfold) - a separate site built for that purpose. This wiki remains the source of truth for tdf26-specific process, roadmap, and retrospectives.
+
 ## Philosophy and principles
 
 **Small batches** - Releases are scoped to 1-3 goals. Issues are small, PRs are focused, and work ships frequently. Scope creep is the enemy of momentum.
