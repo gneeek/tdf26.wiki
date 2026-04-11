@@ -22,7 +22,7 @@ The v1.3.5 release and its retrospective surfaced several meta-learnings about h
 
 This release solves the problem of carrying forward the single most urgent process or skills improvement from the v1.3.5 retro and the current planning notes. That means one item chosen at release start that either makes subsequent releases cheaper to ship, or adds material to the portable practices published on unfold. Single item, scope narrowed at release start, finished by Sunday night so that developer-experience work can begin Monday morning.
 
-**v1.4.2 - Removing recurring developer drag**
+**v1.4.2 - Removing recurring developer drag** ([milestone](https://github.com/gneeek/tdf26/milestone/36))
 
 *Goal 4: Developer experience.*
 
@@ -30,7 +30,7 @@ Several developer-experience items are known to cause friction on every release 
 
 This release solves the problem of removing the single most vital piece of recurring developer drag, chosen at release start from the open developer-experience backlog. Narrow scope, single focus, finished before the Wednesday segment 4 reader commitment.
 
-**v1.4.3 - Protecting the incoming publisher (conditional)**
+**v1.4.3 - Protecting the incoming publisher (conditional)** ([milestone](https://github.com/gneeek/tdf26/milestone/37))
 
 *Goal 3: Publisher experience.*
 
