@@ -1,18 +1,8 @@
 # Roadmap
 
-Last updated: v1.4.0 release (2026-04-11)
+Last updated: v1.4.1 release (2026-04-12)
 
 ## Now
-
-**v1.4.1 - Capturing process momentum from v1.3.5 and v1.4.0** ([milestone](https://github.com/gneeek/tdf26/milestone/34))
-
-*Goal 5: Process and skills improvement.*
-
-The v1.3.5 and v1.4.0 retrospectives surfaced several meta-learnings about how we work: the two-agent ownership model, the unfold site as a distillation venue for portable practices, release-ceremony friction, setup-time default risks, parallel Claude sessions coordinating via issue comments, and the git worktree pattern for parallel branch work. These insights are perishable. They decay if they are not operationalized while fresh.
-
-This release solves the problem of carrying forward the single most urgent process or skills improvement from the v1.3.5 and v1.4.0 retros and the current planning notes. That means one item chosen at release start that either makes subsequent releases cheaper to ship, or adds material to the portable practices published on unfold. Single item, scope narrowed at release start, finished by Sunday night so that developer-experience work can begin Monday morning.
-
-## Next
 
 **v1.4.2 - Removing recurring developer drag** ([milestone](https://github.com/gneeek/tdf26/milestone/36))
 
@@ -52,6 +42,7 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.4.1** - Capturing process momentum - nested OODA loops and parallel branches/sessions notes entries on unfold, label hygiene audit ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.1))
 - **v1.4.0** - Keeping the reader commitment - segment 3 (The Causse Between), town positions verified against GPX, nearby attractions deduplicated via route-proximity, dropdown subtitles + em-dash cleanup, rider stats mobile fullscreen fix ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.0))
 - **v1.3.5** - Unfold v1 ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.5) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.3.5) | [site](https://gneeek.github.io/unfold) | [source](https://github.com/gneeek/unfold)) - first version of the portable practices companion site, home page with philosophy section, three stub pages, three migrated notes entries, pretty permalinks
 - **v1.3.4** - Segment 2 content, gradient fix, dataCutoff bug fix, CI draft check fix ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.4) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.3.1-v1.3.4))
