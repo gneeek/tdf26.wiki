@@ -1,24 +1,38 @@
 # Roadmap
 
-Last updated: v1.4.1 release (2026-04-12)
+Last updated: 2026-04-16 after the v1.4.2 retrospective and re-planning.
 
 ## Now
 
-**v1.4.2 - Removing recurring developer drag** ([milestone](https://github.com/gneeek/tdf26/milestone/36))
+**v1.4.3 - Audit points system** ([milestone](https://github.com/gneeek/tdf26/milestone/36))
+
+*Goal 2: Content quality.*
+
+Single-issue release. The segment 4 retrospective surfaced a data divergence: `data/segments.json` assigns the Puy Boubou climb to segment 4, while `data/competition/points-config.json` places it in segment 5 at km 32.8. The segment 4 narrative followed the first source. Same class of divergence likely affects other climbs and sprints. This release audits all 10 climbs and 5 sprints across the two files, reconciles to a single source of truth, and adds validation to catch future divergence.
+
+Per the content-change rule agreed during the v1.4.2 retro, this release does not modify any published content. Corrections pick up in later entries.
+
+**v1.4.4 - Removing recurring developer drag** ([milestone](https://github.com/gneeek/tdf26/milestone/37))
 
 *Goal 4: Developer experience.*
 
-Several developer-experience items are known to cause friction on every release cycle: manual release ceremony, missing pre-publish verification that has already allowed broken content to reach production, temporal coupling in the stats pipeline that has caused at least two production bugs, and the CLAUDE.md legibility question from #309. Not all of these are equally vital, but each adds recurring drag to every piece of work that follows.
+Several developer-experience items are known to cause friction on every release cycle. This release removes the single most vital piece, chosen at release start from the candidate list. Narrow scope, single focus.
 
-This release solves the problem of removing the single most vital piece of recurring developer drag, chosen at release start from the open developer-experience backlog. Narrow scope, single focus, finished before the Wednesday segment 4 reader commitment.
+Candidates attached to the milestone: #358 (destructive-git hook), #322 (pre-publish verification), #328 (stats pipeline temporal coupling), #339 (release ceremony skill), #309 (CLAUDE.md legibility).
 
-**v1.4.3 - Protecting the incoming publisher (conditional)** ([milestone](https://github.com/gneeek/tdf26/milestone/37))
+**v1.4.5 - Segment 5 and homepage layout** ([milestone](https://github.com/gneeek/tdf26/milestone/39))
+
+*Goal 2: Content quality. Goal 1: Reader experience.*
+
+Publishes segment 5 entry on Sun 2026-04-19 (blocked on v1.4.3 completing, since the Puy Boubou assignment decision changes what segment 5 covers). Also ships the homepage layout fix (#361) so that recent entries are visible near the top of the page on desktop and mobile — currently readers scroll past the introduction, the race rules, the DayCounter, the route map, and the elevation chart before seeing any entry links.
+
+**v1.4.6 - Protecting the incoming publisher (conditional)** ([milestone](https://github.com/gneeek/tdf26/milestone/40))
 
 *Goal 3: Publisher experience.*
 
-A second publisher joins the project no earlier than April 14 and no later than April 21. Before that person encounters the current admin and publishing surface, known publisher-hostile bugs should be fixed: silent corruption on the image picker save path, and silent success on the rider data save path when the underlying stats regeneration has actually failed. Both have been known since the v1.3.5 maintainability review but have not yet had a release slot.
+Conditional on v1.4.3, v1.4.4, and v1.4.5 finishing with time before the publisher introduction window (Apr 20-21 soft limit). Protect the incoming publisher from known publisher-hostile bugs: silent corruption on the image picker save path (#327) and silent success on the admin API rider data save path (#330). If the preceding releases run long, this slips to a later window.
 
-This release solves the problem of protecting the incoming publisher from at least one of the two publisher-hostile bugs before they start using the tool. Conditional on v1.4.2 finishing before the Wednesday segment 4 deadline. If v1.4.2 runs long, segment 4 takes priority and this release slips to a later window.
+## Later
 
 **v1.5.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
@@ -32,8 +46,6 @@ As the Tour de France itself approaches in July, readers will want to see live r
 
 Many publishing operations currently require code changes or direct file edits: POI editing, site settings, publish schedule management. This creates friction for any publisher who is not already familiar with the codebase. This release gives publishers UI-based control over these operations so that non-developer publishers can contribute without needing a full development environment.
 
-## Later
-
 **Accessibility** - Reader experience (Goal 1) extended to readers with accessibility needs. A WCAG accessibility audit and remediation across all pages and components. Not yet scoped to a release, but inherited from the broader reader-experience commitment.
 
 ## Ongoing
@@ -42,6 +54,7 @@ Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops 
 
 ## Completed
 
+- **v1.4.2** - Correct Collonges ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.2) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.2)) - Collonges-la-Rouge positioning, display, and narrative corrections. The retro covers the period through the segment 4 publish on Wed 2026-04-15 and the lost-commit incident that preceded it.
 - **v1.4.1** - Capturing process momentum - nested OODA loops and parallel branches/sessions notes entries on unfold, label hygiene audit ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.1))
 - **v1.4.0** - Keeping the reader commitment - segment 3 (The Causse Between), town positions verified against GPX, nearby attractions deduplicated via route-proximity, dropdown subtitles + em-dash cleanup, rider stats mobile fullscreen fix ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.0) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.0))
 - **v1.3.5** - Unfold v1 ([release](https://github.com/gneeek/tdf26/releases/tag/v1.3.5) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.3.5) | [site](https://gneeek.github.io/unfold) | [source](https://github.com/gneeek/unfold)) - first version of the portable practices companion site, home page with philosophy section, three stub pages, three migrated notes entries, pretty permalinks
