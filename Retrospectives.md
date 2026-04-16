@@ -13,6 +13,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.4.2 | 2026-04-16 | Correct Collonges and the lost segment 4 commit | [Retro v1.4.2](Retro-v1.4.2) |
 | v1.4.1 | 2026-04-12 | Process momentum - nested OODA loops + parallel sessions on unfold | [Retro v1.4.1](Retro-v1.4.1) |
 | v1.4.0 | 2026-04-11 | Keeping the reader commitment - segment 3 + reader-facing fixes | [Retro v1.4.0](Retro-v1.4.0) |
 | v1.3.5 | 2026-04-11 | Unfold v1 - portable practices companion site | [Retro v1.3.5](Retro-v1.3.5) |
