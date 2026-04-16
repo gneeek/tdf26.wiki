@@ -12,6 +12,8 @@ Single-issue release. The segment 4 retrospective surfaced a data divergence: `d
 
 Per the content-change rule agreed during the v1.4.2 retro, this release does not modify any published content. Corrections pick up in later entries.
 
+## Next
+
 **v1.4.4 - Removing recurring developer drag** ([milestone](https://github.com/gneeek/tdf26/milestone/37))
 
 *Goal 4: Developer experience.*
