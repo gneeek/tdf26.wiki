@@ -1,32 +1,31 @@
 # Roadmap
 
-Last updated: 2026-04-16 after the v1.4.2 retrospective and re-planning.
+Last updated: 2026-04-18 after sprint re-shape around the "publish better each time" principle.
+
+## Principle: publish better each time
+
+From v1.4.5 onward, every release combines content (the publish) with at least one reader-experience improvement and at least one developer-experience improvement. Content alone is not a release. Pure reader-experience or pure developer-experience releases may still happen when the calendar allows, but the default shape pairs them with the next publish so that every reader-facing drop demonstrably moves the project forward on multiple goals at once.
 
 ## Now
 
-**v1.4.3 - Audit points system** ([milestone](https://github.com/gneeek/tdf26/milestone/36))
+**v1.4.5 - Publish better: segment 5 with reader and dev improvements** ([milestone](https://github.com/gneeek/tdf26/milestone/39))
 
-*Goal 2: Content quality.*
+*Goal 2 (content quality) + Goal 1 (reader experience) + Goal 4 (developer experience).*
 
-Single-issue release. The segment 4 retrospective surfaced a data divergence: `data/segments.json` assigns the Puy Boubou climb to segment 4, while `data/competition/points-config.json` places it in segment 5 at km 32.8. The segment 4 narrative followed the first source. Same class of divergence likely affects other climbs and sprints. This release audits all 10 climbs and 5 sprints across the two files, reconciles to a single source of truth, and adds validation to catch future divergence.
+The first release under the "publish better each time" principle. Consolidates what was previously three separate milestones (v1.4.3 points audit, v1.4.4 developer drag, v1.4.5 segment 5 + homepage) into one sprint that ships as one release.
 
-Per the content-change rule agreed during the v1.4.2 retro, this release does not modify any published content. Corrections pick up in later entries.
+Contents:
+
+- **#362 climb/sprint points audit** — reconciles `data/segments.json` with `data/competition/points-config.json`, adds validation to catch future divergence. Unblocks segment 5 content since Puy Boubou moves from segment 4 to segment 5 under the corrected data.
+- **#360 segment 5 entry** — "Puy Boubou": narrative, images, weather. Publishes Sun 2026-04-19.
+- **#361 homepage layout fix** — recent entries appear near the top of the page on desktop and mobile. Ships with segment 5.
+- **#358 destructive-git PreToolUse hook** — blocks destructive git commands when the tree is dirty or has local-only commits. Paired with a `.gitignore` curation pass (12 untracked items in the working tree as of 2026-04-16). Lands after segment 5 publishes, before v1.4.5 is tagged.
+
+Publish sequence: segment 5 ships on schedule Sun 2026-04-19 carrying #362 + #360 + #361. The #358 hook + `.gitignore` pair-work lands during the week, with v1.4.5 tagged no later than Wed 2026-04-22.
+
+Per the content-change rule agreed during the v1.4.2 retro, this release does not modify published content. The Puy Boubou correction picks up in segment 5 rather than retroactively editing segment 4.
 
 ## Next
-
-**v1.4.4 - Removing recurring developer drag** ([milestone](https://github.com/gneeek/tdf26/milestone/37))
-
-*Goal 4: Developer experience.*
-
-Several developer-experience items are known to cause friction on every release cycle. This release removes the single most vital piece, chosen at release start from the candidate list. Narrow scope, single focus.
-
-Candidates attached to the milestone: #358 (destructive-git hook), #322 (pre-publish verification), #328 (stats pipeline temporal coupling), #339 (release ceremony skill), #309 (CLAUDE.md legibility).
-
-**v1.4.5 - Segment 5 and homepage layout** ([milestone](https://github.com/gneeek/tdf26/milestone/39))
-
-*Goal 2: Content quality. Goal 1: Reader experience.*
-
-Publishes segment 5 entry on Sun 2026-04-19 (blocked on v1.4.3 completing, since the Puy Boubou assignment decision changes what segment 5 covers). Also ships the homepage layout fix (#361) so that recent entries are visible near the top of the page on desktop and mobile — currently readers scroll past the introduction, the race rules, the DayCounter, the route map, and the elevation chart before seeing any entry links.
 
 **v1.4.6 - Protecting the incoming publisher (conditional)** ([milestone](https://github.com/gneeek/tdf26/milestone/40))
 
