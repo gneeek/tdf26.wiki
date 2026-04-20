@@ -13,6 +13,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.4.5 | 2026-04-20 | Publish better: segment 5 with reader and dev improvements | [Retro v1.4.5](Retro-v1.4.5) |
 | v1.4.2 | 2026-04-16 | Correct Collonges and the lost segment 4 commit | [Retro v1.4.2](Retro-v1.4.2) |
 | v1.4.1 | 2026-04-12 | Process momentum - nested OODA loops + parallel sessions on unfold | [Retro v1.4.1](Retro-v1.4.1) |
 | v1.4.0 | 2026-04-11 | Keeping the reader commitment - segment 3 + reader-facing fixes | [Retro v1.4.0](Retro-v1.4.0) |
