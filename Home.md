@@ -14,7 +14,7 @@ Reflective writing about the practice itself, portable patterns that may general
 
 **Small batches** - Releases are scoped to 1-3 goals. Issues are small, PRs are focused, and work ships frequently. Scope creep is the enemy of momentum.
 
-**Fast OODA loops** - Observe, Orient, Decide, Act. Ship something, see how it works, adjust, ship again. The feedback cycle between planning, implementation, and production should be as short as possible.
+**Fast OODA loops** - Observe, Orient, Decide, Act. Ship something, see how it works, adjust, ship again. The feedback cycle between planning, implementation, and production should be as short as possible. OODA loops nest at multiple scales in this project - the full treatment lives on unfold at [Loops inside loops: OODA at multiple scales](https://gneeek.github.io/unfold/notes/nested-ooda-loops/).
 
 More content on philosophy and principles to follow.
 
