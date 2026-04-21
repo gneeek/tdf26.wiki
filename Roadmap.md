@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: 2026-04-20 at v1.4.6 planning. First planning session under the retro-precedes-planning cadence (established in the v1.4.5 retro).
+Last updated: 2026-04-21 — v1.4.6 planning amended with segment 6 data correctness (#395) and v1.4.8 segment data audit milestone added. First planning session under the retro-precedes-planning cadence (established in the v1.4.5 retro).
 
 ## Principle: publish better each time
 
@@ -24,8 +24,9 @@ Contents:
 - **#383 publish.sh commits its own frontmatter changes** — closes the publish-to-git reconciliation gap so `main` matches the deployed artifact immediately after deploy. Surfaced in the v1.4.5 retro: segment 5 deploy and repo reconciliation separated by 18 hours.
 - **#384 drop admin nav links** to `/admin/schedule` and `/admin/settings` (target pages do not yet exist; restored in v1.6.0 when they ship).
 - **#385 local branch cleanup** — remove stale squash-merged feature branches from the tdf26 checkout. Pairs with #383 on the "keep `git status` load-bearing" theme.
+- **#395 segment 6 data correctness** — added 2026-04-21 during seg 6 publish prep. Beynat and Lanteuil town km values were wrong in `data/town-positions.ts` and `data/segments.json`; the chart label for "Beynat" at km 37.5 was actually Lanteuil's position (38.35), while the real Beynat village is at km 46.23 (seg 7). Surgical per-segment fix. Root-cause fix promoted to v1.4.8.
 
-Publish sequence: segment 6 ships Wed 2026-04-22 carrying #382 + #361 + #381. The developer items (#383, #384, #385) land during the window, with v1.4.6 tagged by Thu 2026-04-23.
+Publish sequence: segment 6 ships Wed 2026-04-22 carrying #382 + #361 + #381. The developer and data items (#383, #384, #385, #395) land during the window, with v1.4.6 tagged by Thu 2026-04-23.
 
 ## Next
 
@@ -42,6 +43,14 @@ Contents:
 - **#380 admin picker attribution fix** — Wikipedia article-search path should resolve full Commons metadata rather than writing placeholder attribution. Cut candidate if the window tightens.
 
 ## Later
+
+**v1.4.8 - Segment data correctness audit** ([milestone](https://github.com/gneeek/tdf26/milestone/42))
+
+*Goal 4 (developer experience) and Goal 2 (content quality).*
+
+Front-loads the verification work that has been happening reactively, one segment at a time (#218, #321, #353, #165, #260, #362, #395). Verifies every town, climb, and attraction in `data/segments.json`, `data/town-positions.ts`, and `data/attractions.json` against the master GPX; produces an audit report for publisher review before any data is mutated; lands per-segment corrections where discrepancies appear; and closes the root-cause gaps in `processing/split_gpx.py` (#341, route-proximity assignment rather than bounding box) and `processing/validate_points.py` (#369, summit-km cross-check) so this class of bug stops recurring. Scoping at the planning session after v1.4.7 ships.
+
+Contents: epic #396 (all 26 segments) and audit-script sub-issue #397, plus the promoted root-cause issues #341 and #369.
 
 **v1.5.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
