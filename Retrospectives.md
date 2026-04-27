@@ -13,6 +13,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.4.9 | 2026-04-27 | Segment 7 publication and release housekeeping | [Retro v1.4.9](Retro-v1.4.9) |
 | v1.4.8 | 2026-04-25 | Segment data correctness audit | [Retro v1.4.8](Retro-v1.4.8) |
 | v1.4.6 + v1.4.7 | 2026-04-24 | Publish better (segment 6) and protecting the incoming publisher | [Retro v1.4.6-v1.4.7](Retro-v1.4.6-v1.4.7) |
 | v1.4.5 | 2026-04-20 | Publish better: segment 5 with reader and dev improvements | [Retro v1.4.5](Retro-v1.4.5) |
