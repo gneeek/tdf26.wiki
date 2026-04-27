@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: 2026-04-21 — v1.4.6 planning amended with segment 6 data correctness (#395) and v1.4.8 segment data audit milestone added. First planning session under the retro-precedes-planning cadence (established in the v1.4.5 retro).
+Last updated: 2026-04-27 — v1.4.9 (segment 7 publication) shipped; v1.4.10 planning establishes a three-parallel-strand structure for the next publish.
 
 ## Principle: publish better each time
 
@@ -10,47 +10,25 @@ Intervention releases *between* publishes (single-goal, urgency-driven, like v1.
 
 ## Now
 
-**v1.4.6 - Publish better: segment 6** ([milestone](https://github.com/gneeek/tdf26/milestone/41))
+**v1.4.10 - Publish better: segment 8** ([milestone](https://github.com/gneeek/tdf26/milestone/45))
 
 *Goal 2 (content quality) + Goal 1 (reader experience) + Goal 4 (developer experience).*
 
-The second release under the "publish better each time" principle. Segment 6 publishes Wed 2026-04-22.
+The first release organised as three parallel strands of Claude work, each in its own session. Targets segment 8's publication on Wed 2026-04-29 alongside a landing-page reader improvement and a clearance pass on the open dependency-update queue. Each strand uses this roadmap as its starting point; per-strand briefs live in `docs/strands/` in the repo.
 
-Contents:
+- **Content strand.** Research the 20km block from Beynat foothills through the Corrèze valley descent into Tulle (segments 8, 9, and 10 together), then split into three diverging narratives. Segment 8 drafts and ships inside v1.4.10; segments 9 and 10 produce drafts that will ship in their own subsequent releases. The cultural payload concentrates at the Tulle end (lace, accordion-making, WWII memory); segments 8 and 9 set up that arrival. Block research up front amortises the expensive context-building across three publishes.
+- **Reader-experience strand.** Improve the experience for readers landing on the homepage. The strand picks one improvement from a candidate set, ships it, and stops; the goal is a noticeably better landing page, not a particular feature.
+- **Developer-experience strand.** Clear the open dependency-update queue. Verify each pending update against a real build and a real test run, merge what is safe, close what is not. Runs in its own git worktree to keep its branch-switching off the shared checkout.
 
-- **#382 segment 6 entry** — the quiet segment. Madrid-review voice, with Machado as implicit literary frame (Generation of '98 poet who died in exile in France, 1939) and Blondin as the cycling-lineage reference; a one-sentence Barthes reference foreshadows the Tour-as-epic argument to be developed at seg 15 (Suc au May).
-- **#361 homepage layout fix** — recent entries appear above the fold on desktop and mobile. Slipped from v1.4.5.
-- **#381 Stage 9 summary stats block** — a scannable summary (distance, elevation, categorized climbs, stage date, segments published) on the homepage, coordinated with #361 so the layout supports both.
-- **#383 publish.sh commits its own frontmatter changes** — closes the publish-to-git reconciliation gap so `main` matches the deployed artifact immediately after deploy. Surfaced in the v1.4.5 retro: segment 5 deploy and repo reconciliation separated by 18 hours.
-- **#384 drop admin nav links** to `/admin/schedule` and `/admin/settings` (target pages do not yet exist; restored in v1.6.0 when they ship).
-- **#385 local branch cleanup** — remove stale squash-merged feature branches from the tdf26 checkout. Pairs with #383 on the "keep `git status` load-bearing" theme.
-- **#395 segment 6 data correctness** — added 2026-04-21 during seg 6 publish prep. Beynat and Lanteuil town km values were wrong in `data/town-positions.ts` and `data/segments.json`; the chart label for "Beynat" at km 37.5 was actually Lanteuil's position (38.35), while the real Beynat village is at km 46.23 (seg 7). Surgical per-segment fix. Root-cause fix promoted to v1.4.8.
-
-Publish sequence: segment 6 ships Wed 2026-04-22 carrying #382 + #361 + #381. The developer and data items (#383, #384, #385, #395) land during the window, with v1.4.6 tagged by Thu 2026-04-23.
+The release tags after segment 8 publishes Wed 2026-04-29; the developer and reader items can land before or after the publish as long as they sit inside the milestone.
 
 ## Next
 
-**v1.4.7 - Protecting the incoming publisher** ([milestone](https://github.com/gneeek/tdf26/milestone/40))
+**v1.4.11 - Publish better: segment 9** — The descent toward Tulle. Segment 9 draft is in flight from v1.4.10's content research; ships Sun 2026-05-03. A reader and a developer item will be scoped at the v1.4.10 retro.
 
-*Goal 3: Publisher experience.*
-
-Intervention release before segment 7 (Sun 2026-04-26), where the second publisher's onboarding window opens. Addresses three known publisher-hostile bugs. Test-first discipline required: failing tests land before implementation. The retro will measure how well the discipline held and whether the cost was worth the signal.
-
-Contents:
-
-- **#327 silent image frontmatter corruption** on the image picker save path — swap the single-line regex for a proper YAML parser so multi-line `images:` lists round-trip correctly. Must ship.
-- **#330 admin API silent failures** on the rider data save path — propagate subprocess exit codes; also re-run `calculate_points.py` after stats updates so rankings cannot fall out of sync. Must ship.
-- **#380 admin picker attribution fix** — Wikipedia article-search path should resolve full Commons metadata rather than writing placeholder attribution. Cut candidate if the window tightens.
+**v1.4.12 - Publish better: segment 10** — Tulle: lace, accordion, memory. Segment 10 draft is also in flight from v1.4.10's content research; ships Wed 2026-05-06. Reader and developer items scoped at the v1.4.11 retro.
 
 ## Later
-
-**v1.4.8 - Segment data correctness audit** ([milestone](https://github.com/gneeek/tdf26/milestone/42))
-
-*Goal 4 (developer experience) and Goal 2 (content quality).*
-
-Front-loads the verification work that has been happening reactively, one segment at a time (#218, #321, #353, #165, #260, #362, #395). Verifies every town, climb, and attraction in `data/segments.json`, `data/town-positions.ts`, and `data/attractions.json` against the master GPX; produces an audit report for publisher review before any data is mutated; lands per-segment corrections where discrepancies appear; and closes the root-cause gaps in `processing/split_gpx.py` (#341, route-proximity assignment rather than bounding box) and `processing/validate_points.py` (#369, summit-km cross-check) so this class of bug stops recurring. Scoping at the planning session after v1.4.7 ships.
-
-Contents: epic #396 (all 26 segments) and audit-script sub-issue #397, plus the promoted root-cause issues #341 and #369.
 
 **v1.5.0 - Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
@@ -74,6 +52,10 @@ Literary through-lines are also tracked ongoing. The Barthes "Tour as epic" argu
 
 ## Completed
 
+- **v1.4.9** - Segment 7 publication: The road through Beynat ([retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.9)) - segment 7 published Sun 2026-04-26, anchored by the Cabane de la Fée Neolithic dolmen. First retro produced under formal `/retro` skill enforcement; pair-writing disclosure footer introduced on entries from segment 7 onward.
+- **v1.4.8** - Segment data correctness audit ([retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.8)) - end-to-end verification of every town, climb, and attraction in `data/segments.json` against the master GPX, with per-segment corrections and root-cause fixes to `processing/split_gpx.py` (route-proximity assignment) and `processing/validate_points.py` (summit-km cross-check). Closes the class-of-bug that produced segment 6's Beynat/Lanteuil correction.
+- **v1.4.7** - Protecting the incoming publisher ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.7) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.6-v1.4.7)) - intervention release before the second publisher's onboarding window opened. Image frontmatter corruption fixed with a YAML parser; rider-data save path silent failures replaced with subprocess exit-code propagation; admin picker attribution corrected. Test-first discipline measured in retro.
+- **v1.4.6** - Publish better: segment 6 ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.6) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.6-v1.4.7)) - second release under the publish-better-each-time principle. Segment 6 published 2026-04-22 with a homepage layout fix surfacing recent entries above the fold, a Stage 9 summary stats block, `publish.sh` self-committing its own frontmatter changes, admin nav cleanup, and stale-branch hygiene.
 - **v1.4.5** - Publish better: segment 5 with reader and dev improvements ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.5) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.5)) - first full execution of the "publish better each time" shape. Segment 5 published on schedule 2026-04-19; inline visual primitives (InlineFigure, StreetViewEmbed) invented under content pressure; climb/sprint points audit with CI validation; destructive-git PreToolUse hook paired with `.gitignore` curation.
 - **v1.4.2** - Correct Collonges ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.2) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.2)) - Collonges-la-Rouge positioning, display, and narrative corrections. The retro covers the period through the segment 4 publish on Wed 2026-04-15 and the lost-commit incident that preceded it.
 - **v1.4.1** - Capturing process momentum - nested OODA loops and parallel branches/sessions notes entries on unfold, label hygiene audit ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.1) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.1))
