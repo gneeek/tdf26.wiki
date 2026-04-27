@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: 2026-04-27 — v1.4.9 (segment 7 publication) shipped; v1.4.10 planning establishes a three-parallel-strand structure for the next publish.
+Last updated: 2026-04-27 — v1.4.10 in flight (segs 8 / 9 / 10 drafts in PR); v1.4.11 scoped at planning as a security and bug-class intervention release between segment 8 and segment 9 publication; segment-9 and segment-10 publish releases renumber to v1.4.12 and v1.4.13.
 
 ## Principle: publish better each time
 
@@ -24,9 +24,21 @@ The release tags after segment 8 publishes Wed 2026-04-29; the developer and rea
 
 ## Next
 
-**v1.4.11 - Publish better: segment 9** — The descent toward Tulle. Segment 9 draft is in flight from v1.4.10's content research; ships Sun 2026-05-03. A reader and a developer item will be scoped at the v1.4.10 retro.
+**v1.4.11 - Security and bug-class cleanup** ([milestone](https://github.com/gneeek/tdf26/milestone/46))
 
-**v1.4.12 - Publish better: segment 10** — Tulle: lace, accordion, memory. Segment 10 draft is also in flight from v1.4.10's content research; ships Wed 2026-05-06. Reader and developer items scoped at the v1.4.11 retro.
+*Goal 5 (process) + Goal 4 (developer experience) + Goal 3 (publisher experience).*
+
+Intervention release in the four-day gap between segment 8 publication (v1.4.10, Wed 2026-04-29) and segment 9 publication (v1.4.12, Sun 2026-05-03). No content anchor; the publish-better-each-time shape does not apply to interventions, following the v1.4.7 precedent. Three goals:
+
+- **Process: clear high-severity CodeQL alerts.** Two trackers covering the eight remaining high-severity / hygiene alerts opened 2026-04-25: image-attribution sanitization (#440, seven alerts) and deploy-workflow GITHUB_TOKEN permissions (#442, one alert). Closes the security-tab queue down to one parked item (#441, low-severity admin shell-injection, deferred per not-internet-exposed context).
+- **Developer experience: close lingering bug-classes.** Two parallel-source-of-truth and silent-failure cleanups, each of which has bitten the project once. #422 derives `CATEGORIZED_CLIMBS` from `points-config.json` (root cause of the #369 Côte de Malemort display bug). #426 adds explicit exit-code handling to `publish.sh` Step 8 (root cause of the seg 7 false-success deploy print).
+- **Publisher experience (stretch): reduce publish-day interrupts.** #425 automates `better-sqlite3` rebuild on install or dev/publish startup. Drops out of scope if the four commit-tier items consume the available window. Stretch tier.
+
+Success bar is three of the four commit-tier items landing; stretch is all five (publisher item ships too). Release tags when items ship; cadence is set by the items, not by a publication date.
+
+**v1.4.12 - Publish better: segment 9** — The descent toward Tulle. Segment 9 draft is in flight from v1.4.10's content research; ships Sun 2026-05-03. Reader and developer items will be scoped at the v1.4.11 retro.
+
+**v1.4.13 - Publish better: segment 10** — Tulle: lace, accordion, memory. Segment 10 draft is also in flight from v1.4.10's content research; ships Wed 2026-05-06. Reader and developer items scoped at the v1.4.12 retro.
 
 ## Later
 
