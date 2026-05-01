@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: 2026-04-27 — v1.4.10 in flight (segs 8 / 9 / 10 drafts in PR); v1.4.11 scoped at planning as a security and bug-class intervention release between segment 8 and segment 9 publication; segment-9 and segment-10 publish releases renumber to v1.4.12 and v1.4.13.
+Last updated: 2026-05-01 — v1.4.10 closed (segment 8 published 2026-04-30); three-milestone shape locked for the week ahead (v1.4.11 Friday, v1.4.12 Saturday, v1.4.13 Sunday for segment 9 publication).
 
 ## Principle: publish better each time
 
@@ -8,37 +8,29 @@ From v1.4.5 onward, every release anchored by a publish combines content with at
 
 Intervention releases *between* publishes (single-goal, urgency-driven, like v1.4.7) are not held to this shape. They exist to address concrete publisher-hostile or correctness issues on a sharp deadline, and are scoped accordingly.
 
-## Now
+## Now (2026-05-01 to 2026-05-03)
 
-**v1.4.10 - Publish better: segment 8** ([milestone](https://github.com/gneeek/tdf26/milestone/45))
+**v1.4.11 - Security cleanup and release ceremony foundation** ([milestone](https://github.com/gneeek/tdf26/milestone/46)) — Friday 2026-05-01
 
-*Goal 2 (content quality) + Goal 1 (reader experience) + Goal 4 (developer experience).*
+*Goal 3 (publisher experience) — with Goal 5 (process) and Goal 4 (developer experience) carrying work that already landed during the seg-8 publish-day window.*
 
-The first release organised as three parallel strands of Claude work, each in its own session. Targets segment 8's publication on Wed 2026-04-29 alongside a landing-page reader improvement and a clearance pass on the open dependency-update queue. Each strand uses this roadmap as its starting point; per-strand briefs live in `docs/strands/` in the repo.
+Reduces recurring publisher pain on publish day and lays the foundation for release-as-ceremony. The publish.sh push-back step that broke under branch protection during the seg 8 publish gets fixed so it stops requiring manual reconciliation on every future publication. Production state becomes visible to readers and contributors via backfilled GitHub Releases for the four tags that have shipped without one (v1.4.8 → v1.4.11), and via a new release-creation step inside publish.sh that fires automatically on every publication going forward. Two small How-We-Work additions land alongside: a late-add policy for publish-day work (no documented ceiling existed; an ad-hoc judgement call landed safely on the seg 8 publish only because the change was three lines), and a slip-rate tally so future retros can answer "is the rider-driven slip rate climbing?" without reconstructing it from frontmatter dates.
 
-- **Content strand.** Research the 20km block from Beynat foothills through the Corrèze valley descent into Tulle (segments 8, 9, and 10 together), then split into three diverging narratives. Segment 8 drafts and ships inside v1.4.10; segments 9 and 10 produce drafts that will ship in their own subsequent releases. The cultural payload concentrates at the Tulle end (lace, accordion-making, WWII memory); segments 8 and 9 set up that arrival. Block research up front amortises the expensive context-building across three publishes.
-- **Reader-experience strand.** Improve the experience for readers landing on the homepage. The strand picks one improvement from a candidate set, ships it, and stops; the goal is a noticeably better landing page, not a particular feature.
-- **Developer-experience strand.** Clear the open dependency-update queue. Verify each pending update against a real build and a real test run, merge what is safe, close what is not. Runs in its own git worktree to keep its branch-switching off the shared checkout.
+**v1.4.12 - Reader improvements and segment 9 prep** ([milestone](https://github.com/gneeek/tdf26/milestone/47)) — Saturday 2026-05-02
 
-The release tags after segment 8 publishes Wed 2026-04-29; the developer and reader items can land before or after the publish as long as they sit inside the milestone.
+*Goal 1 (reader experience) + Goal 2 (content quality).*
+
+Lands one substantive reader-experience improvement: an in-page lightbox for entry images, replacing the current behaviour where image clicks open the source URL in a new tab and pull readers off the entry. A content-quality data correction in the seg-10 area also lands here, surfaced during seg-8 block research. Segment 9's entry gets its final publisher review pass and dataCutoff prep on Saturday; the entry stays in draft and ships under v1.4.13 on Sunday.
+
+**v1.4.13 - Publish better: segment 9** ([milestone](https://github.com/gneeek/tdf26/milestone/48)) — Sunday 2026-05-03
+
+*Goal 2 (content quality) + Goal 1 (reader experience).*
+
+Segment 9 publishes: the descent from the Beynat plateau down into the Corrèze valley toward Tulle. The new release-creation step in publish.sh (from v1.4.11) fires the GitHub Release automatically as part of the deploy — first publication under the release-as-ceremony foundation. Also the first publication after the publish.sh push fix lands, so the manual-reconciliation pattern that fired during the seg 8 publish should not recur.
 
 ## Next
 
-**v1.4.11 - Security and bug-class cleanup** ([milestone](https://github.com/gneeek/tdf26/milestone/46))
-
-*Goal 5 (process) + Goal 4 (developer experience) + Goal 3 (publisher experience).*
-
-Intervention release in the four-day gap between segment 8 publication (v1.4.10, Wed 2026-04-29) and segment 9 publication (v1.4.12, Sun 2026-05-03). No content anchor; the publish-better-each-time shape does not apply to interventions, following the v1.4.7 precedent. Three goals:
-
-- **Process: clear high-severity CodeQL alerts.** Two trackers covering the eight remaining high-severity / hygiene alerts opened 2026-04-25: image-attribution sanitization (#440, seven alerts) and deploy-workflow GITHUB_TOKEN permissions (#442, one alert). Closes the security-tab queue down to one parked item (#441, low-severity admin shell-injection, deferred per not-internet-exposed context).
-- **Developer experience: close lingering bug-classes.** Two parallel-source-of-truth and silent-failure cleanups, each of which has bitten the project once. #422 derives `CATEGORIZED_CLIMBS` from `points-config.json` (root cause of the #369 Côte de Malemort display bug). #426 adds explicit exit-code handling to `publish.sh` Step 8 (root cause of the seg 7 false-success deploy print).
-- **Publisher experience (stretch): reduce publish-day interrupts.** #425 automates `better-sqlite3` rebuild on install or dev/publish startup. Drops out of scope if the four commit-tier items consume the available window. Stretch tier.
-
-Success bar is three of the four commit-tier items landing; stretch is all five (publisher item ships too). Release tags when items ship; cadence is set by the items, not by a publication date.
-
-**v1.4.12 - Publish better: segment 9** — The descent toward Tulle. Segment 9 draft is in flight from v1.4.10's content research; ships Sun 2026-05-03. Reader and developer items will be scoped at the v1.4.11 retro.
-
-**v1.4.13 - Publish better: segment 10** — Tulle: lace, accordion, memory. Segment 10 draft is also in flight from v1.4.10's content research; ships Wed 2026-05-06. Reader and developer items scoped at the v1.4.12 retro.
+**v1.4.14 - Publish better: segment 10** — Wed 2026-05-06. Tulle: lace, accordion, memory. Segment 10 draft is already in the repo from v1.4.10's content research; reader and developer items will be scoped at the v1.4.13 retro.
 
 ## Later
 
@@ -64,6 +56,7 @@ Literary through-lines are also tracked ongoing. The Barthes "Tour as epic" argu
 
 ## Completed
 
+- **v1.4.10** - Publish better: segment 8 with three-parallel-strands experiment ([mid-flight retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.10) | [closure retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.10-closure)) - Segment 8 (Côte de Miel) published 2026-04-30, the project's first one-day rider-driven publication slip. Three reader-experience improvements (homepage thumbnails, entry-archive page reachable from the homepage, entry-page rider-stats strip) plus one late-arriving site-wide reader fix (external links open in a new tab); Dependabot wave cleared (seven PRs, zero source changes); segment 9 and 10 drafts produced via single-pass block research across km 50–70. First release organised as three parallel strands of Claude work; the parallelism produced real throughput compression without rework. Surfaced the publish.sh step-9 push-back failure under branch protection (carries forward into v1.4.11).
 - **v1.4.9** - Segment 7 publication: The road through Beynat ([retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.9)) - segment 7 published Sun 2026-04-26, anchored by the Cabane de la Fée Neolithic dolmen. First retro produced under formal `/retro` skill enforcement; pair-writing disclosure footer introduced on entries from segment 7 onward.
 - **v1.4.8** - Segment data correctness audit ([retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.8)) - end-to-end verification of every town, climb, and attraction in `data/segments.json` against the master GPX, with per-segment corrections and root-cause fixes to `processing/split_gpx.py` (route-proximity assignment) and `processing/validate_points.py` (summit-km cross-check). Closes the class-of-bug that produced segment 6's Beynat/Lanteuil correction.
 - **v1.4.7** - Protecting the incoming publisher ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.7) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.6-v1.4.7)) - intervention release before the second publisher's onboarding window opened. Image frontmatter corruption fixed with a YAML parser; rider-data save path silent failures replaced with subprocess exit-code propagation; admin picker attribution corrected. Test-first discipline measured in retro.
