@@ -13,6 +13,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.4.10 closure | 2026-05-01 | Segment 8 ship and the cleanup burst that followed | [Retro v1.4.10 closure](Retro-v1.4.10-closure) |
 | v1.4.10 | 2026-04-27 | Three parallel strands (publish-better segment 8 in progress) | [Retro v1.4.10](Retro-v1.4.10) |
 | v1.4.9 | 2026-04-27 | Segment 7 publication and release housekeeping | [Retro v1.4.9](Retro-v1.4.9) |
 | v1.4.8 | 2026-04-25 | Segment data correctness audit | [Retro v1.4.8](Retro-v1.4.8) |
