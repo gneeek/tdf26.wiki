@@ -83,6 +83,30 @@ Research-driven content with specific, verifiable details (dates, statistics, na
 - Image validation prompts interactively if an entry has no images. Confirming sets `imagesOptional: true` in frontmatter.
 - Preview the built site before deploying, especially after data or frontmatter changes.
 
+### Late-add policy (publish-day)
+
+Once `publish.sh` starts running, the publish-day window is open. The following rules govern what may land in that window:
+
+**Allowed:**
+- Site-wide template, pipeline, or component changes that are **≤10 lines** and **orthogonal to the shipping entry**, with publisher sign-off. The seg 8 publish landed PR #450 (3 lines wiring `rehype-external-links` into the content pipeline) under this shape.
+
+**Not allowed:**
+- Entry-body or entry-frontmatter changes for the shipping entry, other than the automated mutations `publish.sh` itself makes (`dataCutoff`, `weather`, sometimes `images`).
+- Reader-facing changes greater than 10 lines, or any change that touches the shipping entry's rendering path. Defer to the next non-publish release.
+
+This rule makes the override decision mechanical. The boundary was tested at the seg 8 publish under the no-policy era — the change was safe only because it was small; this declaration codifies the size that is safe.
+
+### Publication slip-rate tally
+
+Internal tracking of publication scheduled-vs-actual deploy days. The slip is invisible to readers (`publishDate` frontmatter is the reader-visible date by design — the day after cutoff). This tally exists for retros to answer "is the rider-driven slip rate climbing?"
+
+Single slips are expected in a contributor-driven cadence; the typical cause is rider stats arriving late. Rising slip frequency would signal rider disengagement, which is the real risk to the project.
+
+| Segment | Scheduled deploy | Actual deploy | Slip (days) | Cause if slipped |
+|---------|------------------|---------------|-------------|------------------|
+| 1–7     | various          | on schedule   | 0           | (all shipped on schedule) |
+| 8       | 2026-04-29 (Wed) | 2026-04-30 (Thu) | 1        | Rider stats arrived late |
+
 ## Conventions
 
 - Avoid emdash characters everywhere - issue titles, PR titles, release notes, commit messages, blog entry content. Use regular hyphens or plain text.
