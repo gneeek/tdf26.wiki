@@ -83,7 +83,11 @@ Research-driven content with specific, verifiable details (dates, statistics, na
 - Image validation prompts interactively if an entry has no images. Confirming sets `imagesOptional: true` in frontmatter.
 - Preview the built site before deploying, especially after data or frontmatter changes.
 
-### Late-add policy (publish-day)
+### Late-add and hotpatch policy
+
+Two distinct shapes of "more work after `publish.sh` starts" need handling: **pre-tag** (between publish.sh start and the release tag) and **post-tag** (after the deploy is live). Both have produced tested precedents; the rules below codify what's in scope for each.
+
+#### Pre-tag (publish.sh in flight)
 
 Once `publish.sh` starts running, the publish-day window is open. The following rules govern what may land in that window:
 
@@ -95,6 +99,14 @@ Once `publish.sh` starts running, the publish-day window is open. The following 
 - Reader-facing changes greater than 10 lines, or any change that touches the shipping entry's rendering path. Defer to the next non-publish release.
 
 This rule makes the override decision mechanical. The boundary was tested at the seg 8 publish under the no-policy era — the change was safe only because it was small; this declaration codifies the size that is safe.
+
+#### Post-tag (already deployed)
+
+Once the publication tag is cut and the build is live, any further change ships as its own tag. There is no "amend the deployed tag" path. The chore-release pattern (build + deploy via `scripts/create-release.sh`) is the supported mechanism — see v1.4.15 (seg 9 publication patch: rider stats + weather persistence) and v1.4.16 (HistoricalContext + Tulle TdF stages) as worked examples, both shipped as own tags within hours of v1.4.14.
+
+**The test** — "would the change look incoherent in the deployed Release notes if not tagged separately?" → yes means new tag. Adding seg-9-related content to v1.4.14's notes after the fact would have hidden the iteration; v1.4.15 and v1.4.16 each carry their own scope on the Releases page.
+
+The content-change rule (`feedback_content_change_rule.md` in agent memory) has a soft window for the period between `publish.sh` finishing and the audience reading the entry. Invoking that window means pre-publish scrutiny missed something; flag the invocation as an acceptable anti-pattern at retro time so upstream causes can be surfaced.
 
 ### Publication slip-rate tally
 
