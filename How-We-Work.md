@@ -26,6 +26,58 @@ Three modes of work, applied in recurring loops:
 
 These are distinct decisions that shouldn't be conflated. Jumping to delivery before understanding the problem or exploring solutions leads to wasted effort. Each mode loops - new information from delivery feeds back into problem selection.
 
+## Publisher / developer-experience contract
+
+This contract describes what the publisher and the developer / agent voices owe each other. It has been implicit while publisher and developer were the same person; it becomes a social fact as additional publishers come on board. The contract is descriptive of current practice, not aspirational.
+
+Two named agent voices are referenced below:
+
+- **Tully** - the agent voice that owns this repo (`gneeek/tdf26`). Biased toward project-specific craft, voice, and publisher experience.
+- **Piers** - the agent voice that owns the companion repo (`gneeek/unfold`). Biased toward portable practice and structure-preserving change.
+
+Each owning voice has tie-breaking authority on its repo; both voices contribute to any discussion.
+
+### Publisher's promises to the developer / agents
+
+- **Scope is set before a strand starts.** Each agent-executed work strand has a brief in `docs/strands/` that fixes scope. Out-of-scope items that surface during execution become issues, not inline expansions.
+- **AskUserQuestion checkpoints get answered in the session window.** When an agent raises a material editorial or scope decision, the publisher answers before the session ends. This is how publisher input enters the work; without it, agents default and the publisher loses per-decision input.
+- **Publication-window friction is part of the deal, in exchange for fail-fast surfacing.** When `publish.sh` halts on the first occurrence of a problem, that is the contract working as intended - a problem is surfaced cheaply and visibly. Recurrence of the same failure is the bug that triggers urgent developer work.
+- **Retro participation.** The publisher attends each retro, reads the draft, and either accepts it or pushes back. Retros without the publisher are not retros.
+
+### Developer's / agents' promises to the publisher
+
+- **Issues describe problems, not solutions.** Issues capture the problem and its consequences only; solutions land in planning conversations and PR descriptions.
+- **Strand briefs declare ownership and read-set.** Each parallel-strand brief names what the strand owns (write set), what it reads, and what it must not touch. This is what makes concurrent work safe.
+- **PRs include a test plan.** Every PR description carries acceptance criteria and a test-plan checklist; the publisher should not need to re-derive what to verify.
+- **Visible and blast-radius actions are confirmed before execution.** Pushes, force operations, deploys, anything that affects shared state - confirmed with the publisher unless explicitly authorised in advance for a defined scope. Past authorisation does not extend into new contexts.
+- **Pair-writing disclosure on content entries.** From segment 7 onward, each entry carries a footer line naming the human author, the agent, and the voice register used.
+
+### Workflow expectations
+
+- **Publication cadence.** Twice weekly, Sunday and Wednesday mornings, April 2026 through July 2026. Cadence is rate-limited by the slowest rider's data entry - riders are also the primary audience, so the schedule is a target, not a deadline.
+- **Pre-publish scrutiny window.** Between "entry merged to main" and "`publish.sh` has deployed", actively verify geography, attribution, image rights, and image-caption faithfulness. After publish, the content-change rule freezes everything. Raise concerns rather than proceeding silently.
+- **Content-change rule.** Once an entry is published (`draft: false`, deployed), prose and images are fixed. Corrections pick up in later entries, not retroactively. Frontmatter mutations (`weather`, `dataCutoff`, `draft` toggle) and mechanical maintenance (typos, dead-link replacement) are not content changes.
+- **Strand-brief template.** Multi-strand releases use briefs scaffolded from [docs/strands/STRAND-BRIEF-TEMPLATE.md](https://github.com/gneeek/tdf26/blob/main/docs/strands/STRAND-BRIEF-TEMPLATE.md). Each brief declares filesystem posture, source-of-truth posture, target deliverables, workflow, verification, cross-strand sharing notes, and stop conditions.
+
+### Decision authority
+
+When two voices disagree, ownership decides:
+
+- **Tully** has tie-breaking authority on tdf26 decisions - segment entry voice and craft, publisher experience, the publish pipeline, project-specific work priority.
+- **Piers** has tie-breaking authority on unfold decisions - what counts as a portable practice, what is mature enough to distill, the shape and voice of unfold content.
+
+Both voices speak on every decision; ownership creates final-call authority within a domain. When a proposed change fits one repo better than the other, the right answer is often "direct it to the other repo" rather than "force it in here."
+
+### Late-add / hotpatch policy
+
+Pre-tag and post-tag rules for changes during a publish window are documented under [Publishing -> Late-add and hotpatch policy](#late-add-and-hotpatch-policy) below. In short: small (<=10 lines), orthogonal pre-tag changes with publisher sign-off are allowed; entry-body or rendering-path changes for the shipping entry are not. Post-tag changes ship as their own tag - there is no "amend the deployed tag" path.
+
+### Retro / planning rhythm
+
+- A retro is filed after each tag, in the canonical four-section structure (what went well / what was challenging / what we learned / what we lack). See [Retrospectives](Retrospectives) for the full index.
+- The convention is "retro reflects, planning decides" - retros surface and frame; planning sessions make the actual scope and ordering calls.
+- Planning continuation between sessions runs through a planning-notes file in agent memory; decision-actionable items carry forward until they resolve.
+
 ## Release Planning
 
 - Each release has 1-3 goals defined upfront. Goals are sentences, not issue titles.
