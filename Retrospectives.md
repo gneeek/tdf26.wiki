@@ -8,6 +8,7 @@ We review after each milestone release. The retro is shown for discussion before
 - **Show before publishing** — draft the retro, review together, then commit to the wiki
 - **Link to milestones and release tags** for traceability
 - **Act on findings** — retro items should become issues, workflow rules, or memory entries
+- **Track slip rate** — [Slip-rate tally](Slip-rate-tally) records carryforward churn per retro
 
 ## Retros
 
