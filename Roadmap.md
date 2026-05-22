@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: 2026-05-12 — Retro v1.4.18 filed 2026-05-11 (seg 11 publication under tag `W19-seg11`, first publication under the [date-based ISO-week tag scheme](https://github.com/gneeek/tdf26/issues/519)). Planning session 2026-05-12 scoped v1.4.19; first instance of the [milestone-scope artifact convention](https://github.com/gneeek/tdf26/blob/main/docs/planning/v1.4.19-scope.md) under [#481](https://github.com/gneeek/tdf26/issues/481) Topic 9b.
+Last updated: 2026-05-22 — [Retro v1.4.19](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.19) filed today after the `W21-seg14` deploy (2026-05-21). Post-retro pre-planning trim 2026-05-22 narrowed v1.4.19 to a four-issue minimal close-out set; ten issues reassigned to v1.4.20. See [docs/planning/NEXT.md](https://github.com/gneeek/tdf26/blob/main/docs/planning/NEXT.md) for the pre-planning trim record.
 
 ## Principle: publish better each time
 
@@ -12,21 +12,30 @@ Intervention releases *between* publishes (single-goal, urgency-driven, like v1.
 
 Production-deploy tags moved to a date-based ISO-week scheme on 2026-05-07 (PR [#532](https://github.com/gneeek/tdf26/pull/532)). Publication deploys tag as `W<NN>-seg<N>` (e.g. `W19-seg11`); non-publication deploys tag as `W<NN>.<N>` (e.g. `W19.1`). Existing semver milestone *names* (v1.4.18, v1.4.19, v1.4.20) stay as-is — future-only migration. Milestones are now issue-bags decoupled from tags; one milestone can span multiple production deploys, and each deploy gets its own retro per [Topic 9c](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.17) (production-deploy-bounded retros).
 
-## Now (2026-05-12 to ~2026-05-20)
+## Now (2026-05-22 to ~2026-05-27)
 
-**v1.4.19 — Reader uplift and segs 14-16 prep** ([milestone](https://github.com/gneeek/tdf26/milestone/52)) — spans `W20-seg12` through `W21-seg14`
+**v1.4.19 — Reader uplift and segs 14-16 prep** ([milestone](https://github.com/gneeek/tdf26/milestone/52)) — spans `W20-seg12` through close after seg 15 or seg 16
 
 *Goal 1 (reader experience) + Goal 2 (content quality) + Goal 4 (developer experience).*
 
-The cycle in progress. Multiple production deploys feed this milestone: seg 12 publishes Wed 2026-05-13 (`W20-seg12`), seg 13 publishes Sun 2026-05-17 (`W20-seg13`), seg 14 publishes Wed 2026-05-20 (`W21-seg14`, milestone close-out target). Three verify-strands run in parallel auto-mode this week ([#498](https://github.com/gneeek/tdf26/issues/498), [#499](https://github.com/gneeek/tdf26/issues/499), [#500](https://github.com/gneeek/tdf26/issues/500)) to prep data for segs 17-26. Reader-uplift focus: map render performance ([#466](https://github.com/gneeek/tdf26/issues/466)), instrumentation ([#483](https://github.com/gneeek/tdf26/issues/483)), entry-card thumbnails ([#535](https://github.com/gneeek/tdf26/issues/535)), climb-display source-of-truth tightening ([#517](https://github.com/gneeek/tdf26/issues/517), [#486](https://github.com/gneeek/tdf26/issues/486)). Data-layer regime continues with audit-trail metadata ([#476](https://github.com/gneeek/tdf26/issues/476)) and parallel-source-of-truth tightening ([#487](https://github.com/gneeek/tdf26/issues/487)). Bug fixes: stats temporal coupling ([#328](https://github.com/gneeek/tdf26/issues/328)) and rider-stats time-of-day ([#541](https://github.com/gneeek/tdf26/issues/541), with consistency assertion). Retro v1.4.18 deliverables (How-We-Work workflow-triad edit; MDC pre-render validator; post-publish hotfix mini-playbook) all land under this milestone.
+Cycle in tail end. Three production deploys already landed: `W20-seg12` (Wed 2026-05-15), `W20-seg13` (Sun 2026-05-17), `W21-seg14` (Thu 2026-05-21). [Retro v1.4.19](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.19) fired Fri 2026-05-22 and surfaced that the "Reader uplift" half of the title had no shipped item yet despite the milestone being past its original close-out target.
 
-Full scope: see [v1.4.19 milestone-scope](https://github.com/gneeek/tdf26/blob/main/docs/planning/v1.4.19-scope.md).
+Post-retro pre-planning trim (2026-05-22) narrowed v1.4.19 to a four-issue minimal close-out set; ten issues reassigned to v1.4.20:
 
-## Next (~2026-05-20 to ~2026-06-03)
+- [#513](https://github.com/gneeek/tdf26/issues/513) — Suc au May points-config drift (seg 15 data correctness, before Sun 2026-05-24 publish).
+- [#564](https://github.com/gneeek/tdf26/issues/564) — Chirac burial location in attractions.json (seg 15 data correctness).
+- [#535](https://github.com/gneeek/tdf26/issues/535) — Improve entry-card thumbnail selection (honours the reader-uplift criterion; strand brief already written).
+- [#518](https://github.com/gneeek/tdf26/issues/518) — Climb summit km drift assertion (five-instance carry across Lachaud, Naves, Mont Bessou, Croix de Pey, Côte des Gardes; retro v1.4.19 promoted from candidate to must-have).
+
+Already shipped this cycle: segs 14-16 verification ([#478](https://github.com/gneeek/tdf26/issues/478), [#498](https://github.com/gneeek/tdf26/issues/498), [#499](https://github.com/gneeek/tdf26/issues/499), [#500](https://github.com/gneeek/tdf26/issues/500)), MDC pre-render validator ([#561](https://github.com/gneeek/tdf26/issues/561) / PR [#563](https://github.com/gneeek/tdf26/pull/563)), stats temporal coupling ([#328](https://github.com/gneeek/tdf26/issues/328) + [#541](https://github.com/gneeek/tdf26/issues/541) / PR [#566](https://github.com/gneeek/tdf26/pull/566)), snapshot tracking (PR [#542](https://github.com/gneeek/tdf26/pull/542)).
+
+Original scope is preserved as point-in-time artifact at [docs/planning/v1.4.19-scope.md](https://github.com/gneeek/tdf26/blob/main/docs/planning/v1.4.19-scope.md). Trim record at [docs/planning/NEXT.md](https://github.com/gneeek/tdf26/blob/main/docs/planning/NEXT.md).
+
+## Next (~2026-05-25 to ~2026-06-10)
 
 **v1.4.20 — TBD** ([milestone](https://github.com/gneeek/tdf26/milestone/53))
 
-The next-after-v1.4.19 milestone. Theme to be set at the planning session that closes v1.4.19. Currently parked items: pre-publish verification ([#322](https://github.com/gneeek/tdf26/issues/322)), publish.sh wiki Roadmap auto-update ([#480](https://github.com/gneeek/tdf26/issues/480), pairs with [/release skill #339](https://github.com/gneeek/tdf26/issues/339)), tour-history feature ([#502](https://github.com/gneeek/tdf26/issues/502)), historical-tdf corridor expansion ([#527](https://github.com/gneeek/tdf26/issues/527)), shell test harness ([#508](https://github.com/gneeek/tdf26/issues/508)), worktree bootstrap fragility ([#509](https://github.com/gneeek/tdf26/issues/509)), full-lifecycle release checklist ([#521](https://github.com/gneeek/tdf26/issues/521)), reduce friction in rider-data reporting ([#409](https://github.com/gneeek/tdf26/issues/409)). 8-10 issues currently slotted.
+The next-after-v1.4.19 milestone. Theme to be set at the planning session that closes v1.4.19 (target ~Mon 2026-05-25 / Tue 2026-05-26). Issue count grew from 7 to 17 with the 2026-05-22 trim: ten issues moved over from v1.4.19 ([#311](https://github.com/gneeek/tdf26/issues/311), [#326](https://github.com/gneeek/tdf26/issues/326), [#466](https://github.com/gneeek/tdf26/issues/466), [#476](https://github.com/gneeek/tdf26/issues/476), [#479](https://github.com/gneeek/tdf26/issues/479), [#481](https://github.com/gneeek/tdf26/issues/481), [#483](https://github.com/gneeek/tdf26/issues/483), [#486](https://github.com/gneeek/tdf26/issues/486), [#487](https://github.com/gneeek/tdf26/issues/487), [#517](https://github.com/gneeek/tdf26/issues/517)) on top of the previously parked items (pre-publish verification [#322](https://github.com/gneeek/tdf26/issues/322), publish.sh wiki Roadmap auto-update [#480](https://github.com/gneeek/tdf26/issues/480) pairs with [/release skill #339](https://github.com/gneeek/tdf26/issues/339), tour-history feature [#502](https://github.com/gneeek/tdf26/issues/502), historical-tdf corridor expansion [#527](https://github.com/gneeek/tdf26/issues/527), shell test harness [#508](https://github.com/gneeek/tdf26/issues/508), worktree bootstrap fragility [#509](https://github.com/gneeek/tdf26/issues/509), full-lifecycle release checklist [#521](https://github.com/gneeek/tdf26/issues/521), reduce friction in rider-data reporting [#409](https://github.com/gneeek/tdf26/issues/409)).
 
 ## Later
 
