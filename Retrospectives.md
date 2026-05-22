@@ -14,6 +14,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| v1.4.19 / W20-seg12 + W20-seg13 + W21-seg14 | 2026-05-22 | Three-cycle Monédières runway: segs 12-14 published, four verify strands closed, MDC validator and stats temporal fix landed | [Retro v1.4.19](Retro-v1.4.19) |
 | v1.4.18 / W19-seg11 | 2026-05-11 | Segment 11 publication, pre-publish corrections, and the post-publish hotfix cycle | [Retro v1.4.18](Retro-v1.4.18) |
 | v1.4.17 | 2026-05-07 | Segment 10 publication, the data-layer regime first run, and strands becoming first-class | [Retro v1.4.17](Retro-v1.4.17) |
 | v1.4.12 - v1.4.16 | 2026-05-03 | Publish-pipeline foundation, seg 9 ship, and a same-day chore release | [Retro v1.4.12-v1.4.16](Retro-v1.4.12-v1.4.16) |
