@@ -15,7 +15,8 @@ Pattern surfaced in retros v1.4.10-closure, v1.4.12-v1.4.16, v1.4.17, v1.4.18 â€
 
 | Retro | Date | New items carried | Items carried >1 retro | Items cleared at next planning |
 |---|---|---|---|---|
-| [v1.4.19](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.19) | 2026-05-22 | 8 | climb-coord assertion (5 instances, parallel-source-of-truth named v1.4.17, climb-coord-specific v1.4.18, this); tour-history surface #502 (3) | _to update at next planning_ |
+| [W21-seg15 + W22-seg16](https://github.com/gneeek/tdf26/wiki/Retro-W21-seg15-W22-seg16) | 2026-05-28 | 6 | 7 carried from v1.4.19 without movement (cross-entry grep ritual, promises-inherited brief section, pre-publish env check, data-file schema headers, attractions.json dead-URL audit, audit-script clustering check, review-strand template variant); tour-history surface #502 (4) | _to update at next planning_ |
+| [v1.4.19](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.19) | 2026-05-22 | 8 | climb-coord assertion (5 instances, parallel-source-of-truth named v1.4.17, climb-coord-specific v1.4.18, this); tour-history surface #502 (3) | climb-coord assertion landed PR #594 within window; remaining 7 carry to W21-seg15+W22-seg16 retro |
 | [v1.4.18](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.18) | 2026-05-11 | 6 | slip-rate tally (4); brief-shape unfold (3); chore-deploy wrapper (3) | 6 (planning 2026-05-12: 1a unfold filed; 1b/d wiki edit decision; 1c validator decision; 1e memory rule; 1f folded into #541; #541 milestoned) |
 | [v1.4.17](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.17) | 2026-05-07 | 8 | slip-rate tally (3); chore-deploy wrapper (2); strands-as-first-class unfold (2) | 8 across two planning sessions (2026-05-07 morning + afternoon resume) |
 | [v1.4.12-v1.4.16](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.12-v1.4.16) | 2026-05-03 | 5 | slip-rate tally (2) | 4 at 2026-05-06 planning |
