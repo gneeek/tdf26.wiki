@@ -14,6 +14,7 @@ We review after each milestone release. The retro is shown for discussion before
 
 | Release | Date | Theme | Page |
 |---------|------|-------|------|
+| W23-seg18 → W26-seg24 | 2026-06-28 | Run-mode, and the runway it quietly spent: first full run-mode cycle (segs 18-24 published, no dev milestone), the drafting runway consumed, and a portability harvest flagged before the project closes | [Retro W23-seg18 → W26-seg24](Retro-W23-seg18-W26-seg24) |
 | W22-seg17 / v1.4.20 + v1.4.21 | 2026-06-02 | The infra chapter closes, content takes the lead: two milestones drained, content runway built for all remaining entries, and the project pivots to reader experience as the near-sole concern | [Retro W22-seg17 / v1.4.20 + v1.4.21](Retro-W22-seg17-v1.4.20-v1.4.21) |
 | W21-seg15 + W22-seg16 | 2026-05-28 | Suc au May to the Long Exhale: seg 15 craft high with three sibling PRs; seg 16 two-pass publish; 2026-05-24 eight-strand blitz closes v1.4.19 milestone | [Retro W21-seg15 + W22-seg16](Retro-W21-seg15-W22-seg16) |
 | v1.4.19 / W20-seg12 + W20-seg13 + W21-seg14 | 2026-05-22 | Three-cycle Monédières runway: segs 12-14 published, four verify strands closed, MDC validator and stats temporal fix landed | [Retro v1.4.19](Retro-v1.4.19) |
