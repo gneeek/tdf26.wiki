@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: 2026-05-28 — planning session closed v1.4.19 (segs 12-16 shipped) and themed v1.4.20 as Publish-pipeline hardening. See [docs/planning/NEXT.md](https://github.com/gneeek/tdf26/blob/main/docs/planning/NEXT.md) for the current handoff and [docs/planning/v1.4.20-scope.md](https://github.com/gneeek/tdf26/blob/main/docs/planning/v1.4.20-scope.md) for what v1.4.20 set out to do.
+Last updated: 2026-06-28 — endgame triage: the backlog was retired, the completed and abandoned milestones were closed, and the project entered its finish-and-close stretch. The only open milestone is [v1.5.0 - Finish line and project close](https://github.com/gneeek/tdf26/milestone/26).
 
 ## Principle: publish better each time
 
@@ -12,55 +12,39 @@ Intervention releases *between* publishes (single-goal, urgency-driven, like v1.
 
 Production-deploy tags moved to a date-based ISO-week scheme on 2026-05-07 (PR [#532](https://github.com/gneeek/tdf26/pull/532)). Publication deploys tag as `W<NN>-seg<N>` (e.g. `W19-seg11`); non-publication deploys tag as `W<NN>.<N>` (e.g. `W19.1`). Existing semver milestone *names* (v1.4.18, v1.4.19, v1.4.20) stay as-is — future-only migration. Milestones are now issue-bags decoupled from tags; one milestone can span multiple production deploys, and each deploy gets its own retro per [Topic 9c](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.17) (production-deploy-bounded retros).
 
-## Now (~2026-05-28 to ~2026-06-10)
+## Now (~2026-06-28 to the 2026-07-12 stage) — Finish line
 
-**v1.4.20 — Publish-pipeline hardening** ([milestone](https://github.com/gneeek/tdf26/milestone/53)) — spans the seg 17-20 run-in deploys
+**v1.5.0 — Finish line and project close** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
 
-*Goal 3 (publisher experience) + Goal 1 (reader reliability) + Goal 5 (process).*
+*Goal 2 (content quality) + Goal 1 (reader experience).*
 
-Segment 16 reached production a day late and briefly returned 404: publish.sh deployed a still-draft entry, and the release step has aborted on the last two publishes. With eleven entries still to ship twice weekly to the race, the publish path itself is now the largest reader-reliability risk. This cycle makes publishing safe and correct without hand-holding.
+The travelogue reaches its destination. The last three segments — 25 (Meymac), 26 (Saint-Angel), and 27 (the Ussel finish) — are drafted and publish through July 3, and a standalone Tour-history reader surface goes live ahead of the real Stage 9 on Sunday 2026-07-12. This is the run-mode finish the [W23-seg18 retro](https://github.com/gneeek/tdf26/wiki/Retro-W23-seg18-W26-seg24) described: the infrastructure is done and the backlog is retired, so the only work that compounds now is landing the content well.
 
-- publish.sh refuses to deploy a still-draft or broken entry, and stops surprising the publisher at the merge/release step.
-- Weather lands on the segment being published, never retroactively on an already-published one.
-- The release ceremony's manual steps move toward automation, guarded by a test harness for the publish scripts.
+- The final segments publish on cadence; the finish entry lands the arc the whole blog has ridden toward.
+- The Tour-history surface goes live for the stage-week reader peak.
 
-Running alongside — and setting the real cadence — is the content line: the segs 17-27 drafting run-in continues twice weekly (seg 17 publishes 2026-05-31), block-research dossiers for segs 20-22 and 23-27 land ahead of their drafts, and a standalone Tour-history essay is prepared for a July-2 publication between seg 26 and seg 27.
+## After the stage — Project close
 
-## Next (~mid-June)
+Once the stage runs, the project closes deliberately rather than trailing off:
 
-**Data reaches the reader** — candidate spine for the milestone after v1.4.20.
-
-*Goal 2 (content quality) + Goal 4 (developer experience).*
-
-Climb lengths, gradients, and summit positions are corrected in the data layer, but several reader-facing surfaces still render hardcoded copies, so the corrections don't reach the page. This cycle makes the rendered entry read from the verified data, so that a data fix is a reader fix.
-
-- Entry pages and stage details show the same climb figures the data holds.
-- The parallel-source-of-truth class is closed everywhere it still renders.
+- A **closing retrospective** covering the finish and the project as a whole.
+- An **archive and handoff** of final state: the rider competition's final standings, the deployed site, and the wiki, research dossiers, and planning record.
+- A **harvest of portable agent-development practices** to [unfold](https://gneeek.github.io/unfold), before the source project goes quiet.
 
 ## Later
 
-**v1.5.0 — Cycling content and map jerseys** ([milestone](https://github.com/gneeek/tdf26/milestone/26))
-
-*Goal 2: Content quality. Goal 1: Reader experience.*
-
-As the Tour de France itself approaches in July, readers will want to see live race data alongside the travelogue. Currently no live pro cycling data is displayed and the map does not show jersey markers for the leaders. This release makes the site feel connected to the real event it has been building up to. Most valuable closer to July. Now also carries the Tour-history reader surface — a standalone essay on the Stage 9 area's Tour history, published July 2 between segments 26 and 27, drawing on research already gathered.
-
-**v1.6.0 — Admin tooling for publishers** ([milestone](https://github.com/gneeek/tdf26/milestone/11))
-
-*Goal 3: Publisher experience.*
-
-Many publishing operations currently require code changes or direct file edits: POI editing, site settings, publish schedule management. This creates friction for any publisher who is not already familiar with the codebase. This release gives publishers UI-based control over these operations so that non-developer publishers can contribute without needing a full development environment. Recently absorbed [#468](https://github.com/gneeek/tdf26/issues/468) (admin image picker HTML+UTM hygiene) from v1.4.18 close-out.
-
-**Accessibility** — Reader experience (Goal 1) extended to readers with accessibility needs. A WCAG accessibility audit and remediation across all pages and components. Not yet scoped to a release, but inherited from the broader reader-experience commitment.
+Feature milestones planned beyond the finish — live race data and map jerseys (the original v1.5.0 scope), publisher admin tooling (v1.6.0), and a WCAG accessibility pass — were **retired at the 2026-06-28 project-close triage**. With the project ending after the July stage they have no runway; their issues are closed not-planned and preserved in history if the project is ever revived. The tour-history reader surface, formerly part of v1.5.0, was carried forward into the finish above.
 
 ## Ongoing
 
-Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops of Tulle, Suc au May, Plateau de Millevaches, Mont Bessou) is tracked as entries are written. Each promise needs text and images in the correct segment. This is a content-quality commitment (Goal 2) that operates alongside whichever release is current.
+Foreshadowed content from segment 1 (red sandstone of Collonges, lace workshops of Tulle, Suc au May, Plateau de Millevaches, Mont Bessou) has been delivered as the entries shipped; the last promises land in the final segments (25-27). This is a content-quality commitment (Goal 2) that closes with the travelogue.
 
-Literary through-lines are also tracked ongoing. The Barthes "Tour as epic" argument staged across segments 6, 12, and 15 (see `project_barthes_callback.md`) is now complete — all three beats landed, the argument earned at Suc au May in seg 15. The Saintsbury voice is reserved for segment 25 (Meymac abbey), with advance notice to the voices project so sample development can happen first (see `project_meymac_voice.md`); the segs 23-27 research dossier settles the voice ahead of drafting. A geological-transition story originally framed for seg 11 is homed in the segs 20-22 research dossier — a Plateau de Millevaches segment or Mont Bessou, where the geology actually changes; sources captured in `project_next_planning_notes.md`.
+Literary through-lines: the Barthes "Tour as epic" argument staged across segments 6, 12, and 15 (see `project_barthes_callback.md`) is complete — all three beats landed, the argument earned at Suc au May in seg 15. The Saintsbury voice reserved for segment 25 (Meymac abbey, see `project_meymac_voice.md`) is drafted in the finish stretch; the geological-transition story homed in the segs 20-22 dossier landed with the Plateau and Mont Bessou entries.
 
 ## Completed
 
+- **v1.4.21 / Data-to-display reconciliation** ([milestone](https://github.com/gneeek/tdf26/milestone/54)) — Corrected climb lengths, gradients, and summit positions reach the reader: entry pages and stage details now read from the verified data, and the parallel-source-of-truth class was closed where it still rendered. Drained 2026-05-30; closed at the 2026-06-28 wind-down.
+- **v1.4.20 / Publish-pipeline hardening** ([milestone](https://github.com/gneeek/tdf26/milestone/53) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-W22-seg17-v1.4.20-v1.4.21)) — publish.sh made safe and quiet (draft and render pre-flight gates, merge idempotency, weather targeting), a bats shell-test harness and a per-entry render-check added, and the release ceremony automated behind a `/release` skill. Segments 17-24 published in run-mode across `W22-seg17`–`W26-seg24` (2026-06-01 → 2026-06-27), covered by the [W22-seg17](https://github.com/gneeek/tdf26/wiki/Retro-W22-seg17-v1.4.20-v1.4.21) and [W23-seg18](https://github.com/gneeek/tdf26/wiki/Retro-W23-seg18-W26-seg24) retros.
 - **v1.4.19 / `W20-seg12`–`W22-seg16`** — Reader uplift and segs 14-16 prep ([retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.19) | [seg15-16 retro](https://github.com/gneeek/tdf26/wiki/Retro-W21-seg15-W22-seg16) | [milestone](https://github.com/gneeek/tdf26/milestone/52)) — Segments 12 through 16 published 2026-05-15 → 2026-05-28 (`W20-seg12`, `W20-seg13`, `W21-seg14`, `W21-seg15`, `W22-seg16`). Reader uplift shipped as editorial entry-card thumbnail selection; data-layer work landed the climb summit-km drift assertion, the MDC pre-render validator, the rider-stats temporal-coupling fix, segs 17-27 data verification, and the tour-history corridor expansion. Closed after the `W22-seg16` deploy. Scope snapshot at [docs/planning/v1.4.19-scope.md](https://github.com/gneeek/tdf26/blob/main/docs/planning/v1.4.19-scope.md).
 - **v1.4.18 / `W19-seg11`** — Data-layer stability and seg 11 prep ([release](https://github.com/gneeek/tdf26/releases/tag/W19-seg11) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.18) | [milestone](https://github.com/gneeek/tdf26/milestone/51)) — Segment 11 (Côte des Naves) published 2026-05-11 with extensive pre-publish corrections (Stade Cueille chronology, Tintignac compass, geological framing reframed as topographic, bocage block with sourced footnotes). First production deploy under the date-based ISO-week tag scheme. Post-publish hotfix cycle: rider-stats time-of-day bug surfaced ([#541](https://github.com/gneeek/tdf26/issues/541)), EntryCard objectPosition pass-through landed (PR [#540](https://github.com/gneeek/tdf26/pull/540)), snapshot-files gitignore lifted (PR [#542](https://github.com/gneeek/tdf26/pull/542)). EntryCard component extracted (PR [#536](https://github.com/gneeek/tdf26/pull/536), [#522](https://github.com/gneeek/tdf26/issues/522)); CodeQL shell-injection alerts cleared (PR [#533](https://github.com/gneeek/tdf26/pull/533), [#441](https://github.com/gneeek/tdf26/issues/441)); tour-history research dossier landed (PR [#526](https://github.com/gneeek/tdf26/pull/526), refs [#502](https://github.com/gneeek/tdf26/issues/502)); date-based tag scheme shipped (PR [#532](https://github.com/gneeek/tdf26/pull/532), [#519](https://github.com/gneeek/tdf26/issues/519)).
 - **v1.4.17** — Segment 10 publication, data-layer regime first run, strands becoming first-class ([release](https://github.com/gneeek/tdf26/releases/tag/v1.4.17) | [retro](https://github.com/gneeek/tdf26/wiki/Retro-v1.4.17)) — Segment 10 (Tulle) published Wed 2026-05-06. Three v1.4.18-milestoned strands shipped under this tag (Strand A segs 11-13 verification, Strand B per-source-of-truth assertions, Strand C JSON Schema validation), surfacing the milestone-vs-tag drift that motivated Topic 9. First clean run of the strand-as-first-class pattern at three-strand parallelism.
